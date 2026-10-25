@@ -1,0 +1,22 @@
+---
+jenis: sumber
+topik: ujian perisian
+dicipta: 2026-10-25
+---
+# Ujian Perisian
+
+## Ringkasan dalam 3 ayat
+Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak rosak semula kemudian. Ujian yang baik mesti gagal bila pepijat wujud, bukan sekadar lulus. Nota ini ialah indeks kepada teknik dan perangkap ujian yang pernah ditemui.
+
+## Perkara penting
+- **Teknik**
+  - [[Ujian mutasi manual]]: rosakkan kod dengan sengaja dan pastikan ada ujian yang gagal.
+- **Perangkap yang pernah ditemui**
+  - [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]: simulasi yang tidak meniru keadaan sebenar.
+  - [[Laravel assertSessionHasErrors hilangkan ralat untuk permintaan seterusnya]]: artifak ujian, bukan pepijat aplikasi.
+  - [[PHPUnit 12 dataProvider docblock tidak berfungsi]]: anotasi lama tidak lagi disokong.
+- Lihat juga: [[Laravel]]
+
+## Sumber asal
+- https://docs.phpunit.de
+- https://laravel.com/docs/testing
