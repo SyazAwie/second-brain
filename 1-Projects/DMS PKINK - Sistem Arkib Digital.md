@@ -40,5 +40,6 @@ Apa yang dikira "siap"?
 - Ujian automatik: 140 ujian (2026-10-25), guna SQLite dalam memori; DB sebenar tidak disentuh oleh ujian.
 
 ## Pautan berkaitan
+- Area: [[Latihan Industri PKINK]]
 - Topik: [[Laravel]], [[Ujian Perisian]], [[OCR dan AI Tempatan]]
 - Nota harian: [[2026-10-25]]
