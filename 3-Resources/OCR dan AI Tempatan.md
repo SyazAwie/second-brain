@@ -11,9 +11,15 @@ OCR (Tesseract, dengan Poppler untuk menukar PDF kepada imej) membaca teks darip
 ## Perkara penting
 - **Alat**
   - [[pdfseparate pecah PDF ikut muka surat]]: pecah PDF himpunan untuk diuji satu demi satu.
+  - [[GLM-OCR - model OCR penglihatan tempatan]]: model penglihatan kecil yang boleh membaca tulisan tangan blok.
+- **Teknik**
+  - [[Laluan OCR hibrid Tesseract dan model penglihatan]]: Tesseract dahulu, model penglihatan hanya bagi muka surat berkeyakinan rendah.
 - **Masalah yang pernah ditemui**
   - [[Laravel OCR AI segerak gagal Maximum execution time 30 saat]]: OCR + AI segerak boleh melebihi had masa PHP.
   - [[AI tempatan menyalin teks panduan prompt sebagai nilai medan]]: prompt mesti berbentuk arahan, dan output mesti dibersihkan.
+  - [[Tesseract salah baca borang huruf dalam kotak - buang garisan dahulu]]: buang garisan nipis sebelum OCR, pilih hasil terbaik.
+  - [[Ollama lambat kerana model separuh di CPU - num_gpu 99]]: muatkan seluruh model ke GPU.
+  - [[AI pengekstrakan borang salah tahun 2 digit dan tidak konsisten]]: normalkan tarikh secara deterministik, suhu 0.
 - **Pemerhatian**
   - Borang kosong menghasilkan hingar (label borang, tarikh rekaan); ketepatan perlu diuji dengan borang yang sudah diisi.
 - Digunakan dalam: [[DMS PKINK - Sistem Arkib Digital]]

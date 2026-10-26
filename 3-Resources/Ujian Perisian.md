@@ -11,6 +11,8 @@ Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak ros
 ## Perkara penting
 - **Teknik**
   - [[Ujian mutasi manual]]: rosakkan kod dengan sengaja dan pastikan ada ujian yang gagal.
+  - [[Uji paparan responsif guna iframe bila tetingkap tidak boleh diubah saiz]]: semak paparan telefon/tablet dalam satu tab.
+  - Ukur ketepatan OCR/AI dengan set dokumen yang sama sebelum & selepas setiap perubahan (lihat [[Laluan OCR hibrid Tesseract dan model penglihatan]]).
 - **Perangkap yang pernah ditemui**
   - [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]: simulasi yang tidak meniru keadaan sebenar.
   - [[Laravel assertSessionHasErrors hilangkan ralat untuk permintaan seterusnya]]: artifak ujian, bukan pepijat aplikasi.
