@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-01
+topik: Laravel, queue, Windows, Task Scheduler
+up: "[[Laravel]]"
 ---
 # Worker queue Laravel di Windows - tugas log masuk dan kunci tersangkut
 

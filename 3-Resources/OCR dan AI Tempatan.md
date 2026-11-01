@@ -15,6 +15,9 @@ OCR (Tesseract, dengan Poppler untuk menukar PDF kepada imej) membaca teks darip
   - [[GLM-OCR - model OCR penglihatan tempatan]]: model penglihatan kecil yang boleh membaca tulisan tangan blok.
 - **Teknik**
   - [[Laluan OCR hibrid Tesseract dan model penglihatan]]: Tesseract dahulu, model penglihatan hanya bagi muka surat berkeyakinan rendah.
+  - [[Mengesan kotak tanda dan potongan pada borang imbasan dengan PHP GD]]: tanda visual (~~potongan~~, kotak [✓]/[□]) ditulis ke dalam teks OCR untuk AI.
+  - [[Bezakan teks bercetak borang dengan isian menggunakan templat kosong]]: bandingkan imbasan dengan borang kosong, isian dibalut «…».
+  - [[Queue Laravel database untuk kerja OCR berat]]: OCR/AI di latar dengan satu worker, halaman menunggu.
 - **Masalah yang pernah ditemui**
   - [[Laravel OCR AI segerak gagal Maximum execution time 30 saat]]: OCR + AI segerak boleh melebihi had masa PHP.
   - [[AI tempatan menyalin teks panduan prompt sebagai nilai medan]]: prompt mesti berbentuk arahan, dan output mesti dibersihkan.

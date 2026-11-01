@@ -42,11 +42,13 @@ Apa yang dikira "siap"?
 - [x] Sidebar 4 kumpulan + favicon/ikon PWA logo PKINK (PR #26, 2026-10-28)
 - [x] Emel sistem berjenama (PR #27, 2026-10-28)
 - [x] Fasa D: Mod Demo, Mod Percubaan, Cloudflare Quick Tunnel + kod akses terowong (PR #28, 2026-10-28)
-- [ ] Uji demo di telefon sebenar melalui terowong (D6)
-- [ ] T2 queue
+- [x] Uji demo di telefon sebenar melalui terowong (D6, 2026-11-01)
+- [x] T2 queue: OCR/AI di latar, satu worker, halaman menunggu (PR #29, #30, 2026-11-01)
 - [ ] Fasa R dan Fasa H (serahan)
 - [ ] Tindakan pengerasan pelayan (dibuat sendiri)
-- [ ] Templat zon setiap medan + pengesan kotak ✓ untuk borang BD
+- [x] Templat zon setiap medan + pengesan kotak ✓ untuk borang BD → dibuat secara generik sebagai T6 tanda visual (PR #31, 2026-11-01)
+- [x] Fasa TB: templat borang kosong (folder `Templat/`), isian «…» untuk AI, cadangan kategori (PR #32, 2026-11-01)
+- [ ] Fasa TB baki: TB6 borang siap untuk dimuat turun (templat asal diisi + cop + QR), TB4 beza imej, TB7 manual
 - [ ] Set ujian berlabel 30–50 dokumen untuk angka pembentangan PKINK
 - [ ] Senarai semakan sebelum produksi (rujuk `PROGRESS.md` bahagian 0.3)
 - [x] Bahasa Melayu untuk mesej validasi dan halaman ralat (PR #10, 2026-10-27)
@@ -62,9 +64,10 @@ Apa yang dikira "siap"?
 - Semakan manusia sebelum simpan adalah wajib kerana AI tempatan boleh tersilap (lihat [[AI tempatan menyalin teks panduan prompt sebagai nilai medan]]).
 - Ujian automatik: 140 ujian (2026-10-25), guna SQLite dalam memori; DB sebenar tidak disentuh oleh ujian.
 - 2026-10-26: 209 ujian. OCR kini hibrid (lihat [[Laluan OCR hibrid Tesseract dan model penglihatan]]); ketepatan diukur dengan 7 dokumen ujian (data rekaan) dalam folder `Ujian_Borang_Diisi`.
+- 2026-11-01: 439 ujian. OCR/AI kini di latar melalui queue (lihat [[Queue Laravel database untuk kerja OCR berat]]); ketepatan 4 borang BD 70% → 83% melalui tanda visual dan templat borang kosong (lihat [[Mengesan kotak tanda dan potongan pada borang imbasan dengan PHP GD]], [[Bezakan teks bercetak borang dengan isian menggunakan templat kosong]]). Penapis AI mesti sempit: membuang nilai sebenar lebih teruk daripada terlepas nilai rekaan.
 - 2026-10-28: 387 ujian. Kod 2FA melalui emel ditolak; kekal aplikasi authenticator + kod pemulihan (lihat [[Pengesahan dua faktor TOTP dalam Laravel]]).
 
 ## Pautan berkaitan
 - Area: [[Latihan Industri PKINK]]
 - Topik: [[Laravel]], [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[Keselamatan Web]], [[CSS dan UI Web]], [[PowerShell dan Windows]]
-- Nota harian: [[2026-10-25]], [[2026-10-26]], [[2026-10-27]], [[2026-10-28]]
+- Nota harian: [[2026-10-25]], [[2026-10-26]], [[2026-10-27]], [[2026-10-28]], [[2026-11-01]]

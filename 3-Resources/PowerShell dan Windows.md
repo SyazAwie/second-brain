@@ -24,6 +24,7 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)]]
 - **Git Bash dan Task Scheduler**
   - [[Task Scheduler Laravel dari Claude Code (Git Bash)]]
+  - [[Worker queue Laravel di Windows - tugas log masuk dan kunci tersangkut]]: `Register-ScheduledTask` tanpa hak pentadbir.
 - **Penyelenggaraan komputer**
   - [[App masih dalam senarai Installed apps walaupun fail sudah dipadam]]
   - [[Audit dan pembersihan ruang cakera Windows]]

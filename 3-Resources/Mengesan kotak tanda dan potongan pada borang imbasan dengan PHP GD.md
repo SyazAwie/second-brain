@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-01
+topik: OCR, PHP GD, AI tempatan
+up: "[[OCR dan AI Tempatan]]"
 ---
 # Mengesan kotak tanda dan potongan pada borang imbasan dengan PHP GD
 

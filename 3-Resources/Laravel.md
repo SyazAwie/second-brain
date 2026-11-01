@@ -17,10 +17,14 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
   - [[Mesej git commit rosak dalam PowerShell 5.1]]
   - [[php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)]]
   - [[Task Scheduler Laravel dari Claude Code (Git Bash)]]
+  - [[Worker queue Laravel di Windows - tugas log masuk dan kunci tersangkut]]
+- **Queue**
+  - [[Queue Laravel database untuk kerja OCR berat]]
 - **PHP**
   - [[PHP arrow function tangkap pembolehubah ikut nilai - hasil tidak tersimpan]]
   - [[Tera Air PDF Laravel dengan GD dan FPDF (Windows)]]
   - [[Favicon dan ikon PWA daripada satu logo dengan PHP GD]]
+  - [[Mengesan kotak tanda dan potongan pada borang imbasan dengan PHP GD]]
 - **Pangkalan data**
   - [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]]
 - **Ujian (PHPUnit)**

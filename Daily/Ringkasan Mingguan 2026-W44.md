@@ -18,6 +18,9 @@ Julat: Ahad 25 Okt hingga Ahad 1 Nov 2026. Nota harian yang ada: [[2026-10-25]],
 - **28 Okt:** Fasa P siap sepenuhnya (PR #22, #23): tera air, slip ber-QR, delegasi, 2FA, few-shot. Fasa Keselamatan (PR #25). Sidebar + favicon (PR #26). Emel berjenama (PR #27). Fasa D: Mod Demo, Mod Percubaan, Cloudflare Quick Tunnel + kod akses (PR #28). 387 ujian lulus.
 - Keputusan: kod 2FA melalui emel ditolak; kekal aplikasi authenticator + kod pemulihan ([[Pengesahan dua faktor TOTP dalam Laravel]]).
 
+### [[DMS PKINK - Sistem Arkib Digital]] — 1 Nov (PR #29 hingga #33), ditambah selepas ringkasan ditulis
+- D6 diuji di telefon sebenar (OK); T2 queue OCR/AI dengan satu worker; T6 tanda visual borang; Fasa TB templat borang kosong (cadangan saya). Ketepatan 4 borang BD 70% → 83%. Rujuk [[2026-11-01]].
+
 ### Penyelenggaraan komputer (26 Okt)
 - Entri VALORANT "hantu" dalam Installed apps dibuang ([[App masih dalam senarai Installed apps walaupun fail sudah dipadam]]).
 - Ruang kosong cakera C naik dari 60 GB ke 187.5 GB ([[Audit dan pembersihan ruang cakera Windows]]). Folder `results` terpadam sebelum arahan perlindungan diterima, dan tidak dapat dipulihkan.
@@ -89,6 +92,8 @@ Dipetik daripada nota; status selepas tarikh nota tidak dicatat.
 - **DMS PKINK**, nota projek: "Senarai semakan sebelum produksi" dan "Takrifkan Peringkat 2" belum ditanda siap.
 - **Komputer**, 2026-10-26: "entri Riot Vanguard dan servis vgc/vgk masih menunggu dibuang dengan PowerShell admin."
 - **Vault:** 6 nota dalam `0-Inbox` dipindah ke `3-Resources` pada 2026-11-01 selepas ringkasan ini ditulis; Inbox kini kosong. `Templates/Nota Harian.md` belum ada `up: "[[Indeks Nota Harian]]"`, jadi nota harian baharu perlu ditambah sendiri atau templat dikemas kini.
+
+- **Vault (1 Nov, sesi kedua):** 4 nota baharu dalam `0-Inbox` dipindah ke `3-Resources` dan dihubungkan ke hab; Inbox kosong semula.
 
 ## Statistik penyelenggaraan
 - Nota baharu minggu ini: **58** (4 nota harian, 28 nota selesai masalah, 18 nota sumber, 3 hab, 2 Areas, 1 projek, 1 prompt, 1 arkib), ditambah **5** yang dicipta dalam sesi penyelenggaraan ini (3 hab, indeks nota harian, ringkasan ini).
