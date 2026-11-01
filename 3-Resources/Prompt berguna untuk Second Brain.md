@@ -13,3 +13,7 @@ Baca semua nota dalam 0-Inbox. Untuk setiap nota, cadangkan folder PARA yang ses
 ```text
 Baca nota harian 7 hari lepas dalam folder Daily. Ringkaskan apa yang saya buat, apa yang saya belajar, dan tugasan yang belum siap. Simpan ringkasan sebagai nota baharu dalam Daily dengan nama "Ulasan Minggu" diikuti tarikh hari ini.
 ```
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Berkait: [[Indeks Nota Harian]]

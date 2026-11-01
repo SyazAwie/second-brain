@@ -20,3 +20,7 @@ Fail yang dimuat naik pengguna boleh menyerang pelayan bukan sahaja melalui viru
 
 ## Sumber asal
 - OWASP File Upload Cheat Sheet; dokumentasi MpCmdRun
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[Tera Air PDF Laravel dengan GD dan FPDF (Windows)]], [[Sandaran tahan ransomware (simpanan bertingkat dan luar talian)]]

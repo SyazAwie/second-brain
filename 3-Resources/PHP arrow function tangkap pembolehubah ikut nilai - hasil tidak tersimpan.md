@@ -27,3 +27,8 @@ $simpan = function () use (&$hasil, $keluar) {
     file_put_contents($keluar, json_encode($hasil, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 };
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[GLM-OCR - model OCR penglihatan tempatan]]

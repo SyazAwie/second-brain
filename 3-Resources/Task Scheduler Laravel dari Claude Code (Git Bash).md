@@ -41,3 +41,7 @@ schtasks /Query /TN "DMS PKINK Penjadual" /V /FO LIST | Select-String "Status","
 ~~~
 
 Berkaitan: [[DMS PKINK - Sistem Arkib Digital]], [[Paginasi Laravel Rosak dalam Projek Bootstrap]]
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-27]]
+- Berkait: [[Sandaran tahan ransomware (simpanan bertingkat dan luar talian)]], [[Pindah laman Netlify dengan fungsi berjadual ke cPanel]]

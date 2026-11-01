@@ -30,3 +30,6 @@ Remove-Item -LiteralPath 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninst
 ~~~
 
 Lihat juga: [[Get-ItemProperty gagal Specified cast is not valid pada kunci Uninstall]], [[Audit dan pembersihan ruang cakera Windows]]
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]

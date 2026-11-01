@@ -29,3 +29,8 @@ preg_replace_callback(
 
 "options": {"temperature": 0, "seed": 42}
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[AI tempatan menyalin teks panduan prompt sebagai nilai medan]], [[AI tempatan menyalin nilai contoh few-shot ke dokumen lain]], [[Ollama lambat kerana model separuh di CPU - num_gpu 99]], [[Laluan OCR hibrid Tesseract dan model penglihatan]]

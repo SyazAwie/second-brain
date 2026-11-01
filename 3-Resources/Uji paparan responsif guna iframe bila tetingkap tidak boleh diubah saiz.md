@@ -26,3 +26,8 @@ await new Promise(r => setTimeout(r, 2500));
 const d = document.getElementById('f1').contentDocument;
 [d.documentElement.scrollWidth, d.querySelector('.content-panel').scrollHeight]
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Paginasi Laravel Rosak dalam Projek Bootstrap]], [[CSS position sticky tidak melekat kerana lebih tinggi daripada skrin]], [[Semakan Sistem Wedding Amir & Suhailah]]

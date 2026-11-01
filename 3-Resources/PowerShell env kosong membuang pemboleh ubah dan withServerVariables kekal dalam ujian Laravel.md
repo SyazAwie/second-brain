@@ -28,3 +28,8 @@ Remove-Item Env:SANDARAN_FOLDER, Env:SANDARAN_KATA_LALUAN
 # Ujian Laravel: tetapkan IP semula bagi permintaan seterusnya
 $this->withServerVariables(['REMOTE_ADDR' => '10.0.0.1'])->post(route('logout'));
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]]

@@ -25,6 +25,9 @@ Julat: Ahad 25 Okt hingga Ahad 1 Nov 2026. Nota harian yang ada: [[2026-10-25]],
 ### Semakan sistem kawan (27 Okt)
 - Semakan laman Wedding Camera dari 4 sudut (keselamatan, kapasiti, aksesibiliti, responsif); laporan PDF disediakan. Rujuk [[Semakan Sistem Wedding Amir & Suhailah]].
 
+### e-Aduan PPD Pontian (28 Okt, sistem kawan)
+- Repo diselaraskan dengan GitHub, kemudian panduan dan skrip Cron Job disediakan untuk memindah sistem dari Netlify ke cPanel (`cf41584`). Rujuk [[Pindah laman Netlify dengan fungsi berjadual ke cPanel]]. Ditambah pada 2026-11-01 selepas ringkasan ini ditulis.
+
 ### Second Brain
 - Vault mula disusun pada 25 Okt: nota projek, Areas ([[Latihan Industri PKINK]], [[Pengajian UiTM]]), hab Resources.
 - 1 Nov: arahan `/mingguan` ditambah dan penyelenggaraan mingguan pertama dijalankan. Hab baharu dicipta: [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]].

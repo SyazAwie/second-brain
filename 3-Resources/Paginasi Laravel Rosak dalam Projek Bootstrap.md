@@ -37,3 +37,7 @@ public function boot(): void
 ~~~
 
 Berkaitan: [[DMS PKINK - Sistem Arkib Digital]], [[Latihan Industri PKINK]]
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-27]]
+- Berkait: [[Uji paparan responsif guna iframe bila tetingkap tidak boleh diubah saiz]], [[CSS position sticky tidak melekat kerana lebih tinggi daripada skrin]]

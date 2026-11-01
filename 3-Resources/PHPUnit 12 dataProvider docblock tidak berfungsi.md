@@ -30,3 +30,8 @@ public static function perananDisekat(): array
 #[DataProvider('perananDisekat')]
 public function test_peranan_disekat(string $peranan): void { ... }
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Laravel assertSessionHasErrors hilangkan ralat untuk permintaan seterusnya]], [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]

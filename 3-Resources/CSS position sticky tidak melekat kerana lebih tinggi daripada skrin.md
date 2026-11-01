@@ -33,3 +33,8 @@ Percubaan pertama: lajur hanya bersebelahan pada skrin `xl` (≥1200px), jadi pa
 const p = document.querySelector('.pratonton-lekat');
 [getComputedStyle(p).position, p.getBoundingClientRect().height, innerHeight]
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Uji paparan responsif guna iframe bila tetingkap tidak boleh diubah saiz]], [[Paginasi Laravel Rosak dalam Projek Bootstrap]]

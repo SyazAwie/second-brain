@@ -35,3 +35,8 @@ $request->server->add(['HTTP_HOST' => $host, 'SERVER_NAME' => $host, 'HTTPS' => 
 $this->withHeader('CF-Connecting-IP', '203.0.113.9')
     ->get('http://nama-laman.test/dokumen?carian=a');
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[PowerShell env kosong membuang pemboleh ubah dan withServerVariables kekal dalam ujian Laravel]], [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]], [[Mod demo Laravel dengan fail penanda dan pangkalan data salinan]]

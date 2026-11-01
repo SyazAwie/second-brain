@@ -20,3 +20,7 @@ Projek Laravel baharu datang dengan `public/favicon.ico` yang **kosong (0 bait)*
 ## Sumber asal
 - Kerja projek [[DMS PKINK - Sistem Arkib Digital]] (PR #26), 2026-10-28.
 - web.dev: "Adaptive icon support in PWAs with maskable icons" (zon selamat 80%).
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[Web Push Laravel di Windows (OPENSSL_CONF)]], [[Tera Air PDF Laravel dengan GD dan FPDF (Windows)]], [[Emel Laravel berjenama dengan logo dibenam (CID)]], [[php -r gagal dalam PowerShell 5.1 kerana petikan berganda dibuang]]

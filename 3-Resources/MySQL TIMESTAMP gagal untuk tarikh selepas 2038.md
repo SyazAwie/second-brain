@@ -27,3 +27,8 @@ Lajur jenis **TIMESTAMP** di MySQL/MariaDB disimpan sebagai saat sejak 1970 (32-
 ~~~text
 ->update(['dikunci_hingga' => '2037-12-31 23:59:59']) // TIMESTAMP MySQL terhad sehingga 2038-01-19
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Mod demo Laravel dengan fail penanda dan pangkalan data salinan]], [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]

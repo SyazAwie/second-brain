@@ -29,3 +29,8 @@ EOF
 ~~~
 
 Lihat juga: [[php -r gagal dalam PowerShell 5.1 kerana petikan berganda dibuang]] (punca yang sama, gejala berbeza)
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]], [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Laravel tinker --execute tiada output dalam PowerShell]]

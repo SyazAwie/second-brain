@@ -18,3 +18,8 @@ Pemilih CSS `:has()` membolehkan elemen induk digayakan berdasarkan keadaan elem
 
 ## Sumber asal
 - Digunakan dalam borang medan EAV projek DMS PKINK, 2026-10-25.
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Jadual responsif jadi senarai kad dengan data-label]]

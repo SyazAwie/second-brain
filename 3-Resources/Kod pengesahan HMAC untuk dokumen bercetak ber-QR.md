@@ -20,3 +20,7 @@ Untuk membuktikan slip atau sijil bercetak adalah tulen, cetak kod QR yang membu
 
 ## Sumber asal
 - RFC 2104 (HMAC)
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[Pengesahan dua faktor TOTP dalam Laravel]]

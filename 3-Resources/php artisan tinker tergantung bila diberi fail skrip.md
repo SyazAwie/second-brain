@@ -26,3 +26,8 @@ php artisan tinker --execute="require 'C:/laluan/ke/skrip.php';"
 
 php artisan tinker --execute="echo implode(', ', Schema::getColumnListing('users'));"
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Laravel tinker --execute tiada output dalam PowerShell]], [[php -r gagal dalam PowerShell 5.1 kerana petikan berganda dibuang]]

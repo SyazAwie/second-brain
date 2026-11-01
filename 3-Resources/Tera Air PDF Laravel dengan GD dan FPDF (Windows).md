@@ -26,3 +26,8 @@ up: "[[Laravel]]"
 composer require "setasign/fpdf:~1.8"
 pdftoppm -png -r 150 -l 60 input.pdf folder/m
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Favicon dan ikon PWA daripada satu logo dengan PHP GD]], [[Pemeriksaan fail muat naik (antivirus, bom fail, CSP sandbox)]]

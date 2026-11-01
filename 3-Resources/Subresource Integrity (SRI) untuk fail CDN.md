@@ -18,3 +18,7 @@ SRI ialah atribut `integrity` pada tag `<script>` atau `<link>` yang memuat fail
 
 ## Sumber asal
 - MDN: Subresource Integrity
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-27]]
+- Berkait: [[Suntikan formula CSV (CSV injection)]]

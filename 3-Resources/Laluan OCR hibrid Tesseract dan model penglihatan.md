@@ -20,3 +20,8 @@ Tiada satu enjin OCR yang terbaik untuk semua jenis dokumen: Tesseract pantas da
 
 ## Sumber asal
 - Eksperimen sendiri dalam projek DMS PKINK (7 dokumen ujian, 2026-10-26)
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[AI pengekstrakan borang salah tahun 2 digit dan tidak konsisten]], [[Tesseract salah baca borang huruf dalam kotak - buang garisan dahulu]], [[pdfseparate pecah PDF ikut muka surat]]

@@ -36,3 +36,7 @@ foreach ($r in $roots) { foreach ($k in (Get-ChildItem $r -ErrorAction SilentlyC
 ~~~
 
 Lihat juga: [[App masih dalam senarai Installed apps walaupun fail sudah dipadam]]
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Berkait: [[Audit dan pembersihan ruang cakera Windows]]

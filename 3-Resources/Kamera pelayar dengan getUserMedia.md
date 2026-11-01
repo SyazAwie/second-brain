@@ -21,3 +21,7 @@ up: "[[CSS dan UI Web]]"
 
 ## Sumber asal
 - MDN: MediaDevices.getUserMedia()
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-27]]
+- Berkait: [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]]

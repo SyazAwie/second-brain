@@ -22,3 +22,7 @@ Untuk membiarkan orang awam mencuba sistem tanpa menyentuh data sebenar, sediaka
 ## Sumber asal
 - Kerja projek [[DMS PKINK - Sistem Arkib Digital]] Fasa D, 2026-10-28.
 - Berkait: [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]], [[Ujian mutasi manual]].
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]], [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]], [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]]

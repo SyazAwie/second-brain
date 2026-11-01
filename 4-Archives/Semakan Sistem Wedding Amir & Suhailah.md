@@ -22,3 +22,6 @@ Kawan minta semak laman Wedding Camera dia (dibina atas Netlify + Google Apps Sc
 - Laman: https://amir-cinta-ila-wedding.netlify.app
 - Laporan penuh: `C:\Users\syazw\Downloads\Semakan-Sistem-Amir-Suhailah-Wedding.pdf`
 - Nota harian: [[2026-10-27]]
+
+## Pautan berkaitan
+- Berkait: [[Pindah laman Netlify dengan fungsi berjadual ke cPanel]], [[Uji paparan responsif guna iframe bila tetingkap tidak boleh diubah saiz]]

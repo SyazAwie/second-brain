@@ -20,3 +20,7 @@ Ransomware dan penyerang yang memeras ugut biasanya memadam atau menyulitkan san
 
 ## Sumber asal
 - Amalan sandaran 3-2-1; panduan ransomware CyberSecurity Malaysia / CISA
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[Pemeriksaan fail muat naik (antivirus, bom fail, CSP sandbox)]], [[Task Scheduler Laravel dari Claude Code (Git Bash)]]

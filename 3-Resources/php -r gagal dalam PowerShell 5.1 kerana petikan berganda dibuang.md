@@ -36,3 +36,8 @@ echo "{$i[0]}x{$i[1]} {$i['mime']}\n";
 # PowerShell
 php C:\laluan\sementara\semak_logo.php public/images/logo.png
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[php artisan tinker tergantung bila diberi fail skrip]], [[Favicon dan ikon PWA daripada satu logo dengan PHP GD]]

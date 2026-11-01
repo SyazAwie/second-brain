@@ -29,3 +29,8 @@ ollama ps
 POST /api/generate {"model":"...","prompt":"...","format":"json","stream":false,
   "keep_alive":"30m","options":{"num_gpu":99,"num_ctx":4096,"num_predict":2048,"temperature":0.1}}
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[AI pengekstrakan borang salah tahun 2 digit dan tidak konsisten]], [[Laravel OCR AI segerak gagal Maximum execution time 30 saat]], [[GLM-OCR - model OCR penglihatan tempatan]]

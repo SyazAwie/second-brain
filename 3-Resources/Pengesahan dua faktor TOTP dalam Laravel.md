@@ -20,3 +20,7 @@ TOTP (Time-based One-Time Password) menjana kod 6 digit setiap 30 saat daripada 
 
 ## Sumber asal
 - RFC 6238 (TOTP); dokumentasi pragmarx/google2fa
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[Kod pengesahan HMAC untuk dokumen bercetak ber-QR]], [[Emel Laravel berjenama dengan logo dibenam (CID)]]

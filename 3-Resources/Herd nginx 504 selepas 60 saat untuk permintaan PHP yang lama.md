@@ -28,3 +28,8 @@ fastcgi_read_timeout 300s;
 herd restart
 # Ujian: 3 permintaan berat serentak (dikunci satu demi satu) siap 28 / 57 / 84 s, semua 200, tiada 504
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Mod demo Laravel dengan fail penanda dan pangkalan data salinan]], [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]]

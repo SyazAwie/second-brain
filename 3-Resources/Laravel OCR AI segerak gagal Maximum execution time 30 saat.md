@@ -34,3 +34,8 @@ set_time_limit((int) config('services.ocr.had_masa', 300));
 ~~~text
 php -r "echo php_ini_loaded_file(), ' ', ini_get('max_execution_time');"
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Ollama lambat kerana model separuh di CPU - num_gpu 99]], [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]]

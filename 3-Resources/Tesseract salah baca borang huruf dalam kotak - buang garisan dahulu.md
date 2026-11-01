@@ -30,3 +30,8 @@ pdftoppm -r 300 -png borang.pdf hal
 php buang_garis.php hal-1.png bersih-1.png 120 70 6
 tesseract bersih-1.png keluar -l msa+eng tsv
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Laluan OCR hibrid Tesseract dan model penglihatan]], [[GLM-OCR - model OCR penglihatan tempatan]], [[pdfseparate pecah PDF ikut muka surat]]

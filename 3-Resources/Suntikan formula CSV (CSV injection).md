@@ -18,3 +18,7 @@ Bila sistem mengeksport data pengguna ke CSV, sel yang bermula dengan `=`, `+`, 
 
 ## Sumber asal
 - OWASP: CSV Injection
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-27]]
+- Berkait: [[Subresource Integrity (SRI) untuk fail CDN]]

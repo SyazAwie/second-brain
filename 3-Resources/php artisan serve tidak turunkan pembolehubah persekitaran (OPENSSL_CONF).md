@@ -28,3 +28,7 @@ if ($this->app->runningInConsole()) {
     ServeCommand::$passthroughVariables[] = 'OPENSSL_CONF';
 }
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-27]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]

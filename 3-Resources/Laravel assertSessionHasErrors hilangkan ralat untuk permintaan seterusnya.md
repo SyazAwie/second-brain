@@ -27,3 +27,8 @@ $this->from(route('dokumen.create'))->post(route('dokumen.store'), $data)
 
 $this->get(route('dokumen.create'))->assertSee('Baris 2, Kuantiti: nilai tidak sah.');
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]], [[PHPUnit 12 dataProvider docblock tidak berfungsi]]

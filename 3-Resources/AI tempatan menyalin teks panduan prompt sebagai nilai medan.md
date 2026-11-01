@@ -26,3 +26,8 @@ if (in_array(mb_strtolower($nilai), [mb_strtolower($panduan), mb_strtolower($lab
     return null; // biar pengguna isi sendiri di skrin semak
 }
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[AI pengekstrakan borang salah tahun 2 digit dan tidak konsisten]], [[AI tempatan menyalin nilai contoh few-shot ke dokumen lain]]

@@ -34,3 +34,6 @@ Get-Command Remove-Safe   # sahkan CommandType = Function
 Nama lain yang perlu dielak kerana alias terbina: `del`, `rm`, `rd`, `cp`, `mv`, `ls`, `dir`, `cat`, `echo`, `sort`, `diff`.
 
 Lihat juga: [[Audit dan pembersihan ruang cakera Windows]]
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]

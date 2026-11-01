@@ -27,3 +27,8 @@ Jadual HTML biasa memaksa skrol ke tepi pada telefon. Dengan meletakkan label la
   .jadual td::before { content: attr(data-label); font-weight: 700; }
 }
 ```
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[CSS has untuk paparan bersyarat tanpa JavaScript]]

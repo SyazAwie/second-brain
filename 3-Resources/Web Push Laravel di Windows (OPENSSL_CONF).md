@@ -47,3 +47,7 @@ Get-CimInstance Win32_Process -Filter "Name='php.exe'" | Select ProcessId, Creat
 ~~~
 
 Berkaitan: [[DMS PKINK - Sistem Arkib Digital]], [[Task Scheduler Laravel dari Claude Code (Git Bash)]]
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-27]]
+- Berkait: [[php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)]], [[Favicon dan ikon PWA daripada satu logo dengan PHP GD]]

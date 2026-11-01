@@ -17,3 +17,8 @@ up: "[[OCR dan AI Tempatan]]"
 
 ## Sumber asal
 - Digunakan untuk menguji 7 borang Bahagian Digital PKINK melalui Imbas & Arkib, 2026-10-25.
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Tesseract salah baca borang huruf dalam kotak - buang garisan dahulu]], [[Laluan OCR hibrid Tesseract dan model penglihatan]]

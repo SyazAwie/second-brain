@@ -18,3 +18,8 @@ Ujian mutasi menyemak sama ada ujian automatik benar-benar mengesan pepijat, den
 
 ## Sumber asal
 - Digunakan dalam projek DMS PKINK (Peringkat 3 Imbas & Arkib dan K-12), 2026-10-25.
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]

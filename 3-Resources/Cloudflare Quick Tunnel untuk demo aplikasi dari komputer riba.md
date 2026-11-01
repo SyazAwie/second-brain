@@ -23,3 +23,7 @@ up: "[[Laravel]]"
 - Kerja projek [[DMS PKINK - Sistem Arkib Digital]] Fasa D (demo di telefon), 2026-10-28.
 - Dokumentasi Cloudflare: "Quick Tunnels" (TryCloudflare).
 - Berkait: [[Mod demo Laravel dengan fail penanda dan pangkalan data salinan]], [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]].
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[Kamera pelayar dengan getUserMedia]], [[Pindah laman Netlify dengan fungsi berjadual ke cPanel]]

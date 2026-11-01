@@ -28,3 +28,7 @@ Audit ruang cakera dibuat dengan mengukur saiz folder dari atas ke bawah, kemudi
 - Sesi Claude Code, 26 Okt 2026
 - [[PowerShell - fungsi Del ditindih alias terbina]]
 - [[App masih dalam senarai Installed apps walaupun fail sudah dipadam]]
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Berkait: [[Get-ItemProperty gagal Specified cast is not valid pada kunci Uninstall]]

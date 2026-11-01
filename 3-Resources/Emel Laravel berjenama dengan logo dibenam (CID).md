@@ -23,3 +23,7 @@ Emel notifikasi Laravel (`MailMessage`) guna templat Markdown lalai yang boleh d
 - Kerja projek [[DMS PKINK - Sistem Arkib Digital]] (PR #27), 2026-10-28.
 - Dokumentasi Laravel: Mail → Markdown Mailables, Inline Attachments.
 - Berkait: [[Ujian mutasi manual]] (digunakan untuk sahkan ujian "logo sekali sahaja" benar-benar mengesan pepijat).
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Berkait: [[Favicon dan ikon PWA daripada satu logo dengan PHP GD]], [[Pengesahan dua faktor TOTP dalam Laravel]]

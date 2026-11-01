@@ -38,3 +38,8 @@ echo App\Models\User::withTrashed()->find(11)->deleted_at, PHP_EOL;
 ~~~text
 php C:\path\ke\scratchpad\skrip.php
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[php artisan tinker tergantung bila diberi fail skrip]], [[Mesej git commit rosak dalam PowerShell 5.1]]

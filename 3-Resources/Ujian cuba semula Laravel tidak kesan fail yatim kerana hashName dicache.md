@@ -29,3 +29,8 @@ Event::listen(TransactionRolledBack::class, function () use (&$sekali) {
     if (! $sekali) { $sekali = true; Dokumen::create(['no_rujukan' => 'INV/2025/0001', ...]); }
 });
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-25]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Ujian mutasi manual]], [[Laravel assertSessionHasErrors hilangkan ralat untuk permintaan seterusnya]], [[PHPUnit 12 dataProvider docblock tidak berfungsi]], [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]]

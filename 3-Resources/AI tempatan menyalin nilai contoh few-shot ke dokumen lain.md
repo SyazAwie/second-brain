@@ -26,3 +26,8 @@ Kesilapan lalu bagi jenis dokumen ini (dibetulkan oleh staf). Jangan ulang nilai
 jika teks yang sama muncul, ia bukan nilai medan itu:
 - kod "nama_pemohon": "ERASED BN" adalah SALAH (medan ini biasanya kosong; guna null jika tiada nilai jelas)
 ~~~
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-28]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[AI pengekstrakan borang salah tahun 2 digit dan tidak konsisten]]

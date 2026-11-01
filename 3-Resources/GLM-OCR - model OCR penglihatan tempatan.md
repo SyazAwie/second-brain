@@ -20,3 +20,8 @@ GLM-OCR ialah model penglihatan-bahasa kecil (0.9B parameter, lesen MIT) yang me
 ## Sumber asal
 - https://ollama.com/library/glm-ocr
 - https://vdf.ai/blog/best-local-ocr-models/
+
+## Pautan berkaitan
+- Nota harian: [[2026-10-26]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Berkait: [[Ollama lambat kerana model separuh di CPU - num_gpu 99]], [[Tesseract salah baca borang huruf dalam kotak - buang garisan dahulu]], [[PHP arrow function tangkap pembolehubah ikut nilai - hasil tidak tersimpan]]
