@@ -85,7 +85,7 @@ Dipetik daripada nota; status selepas tarikh nota tidak dicatat.
 - **DMS PKINK**, 2026-10-27: "Status Sistem mendedahkan pek bahasa Tesseract `msa` tiada."
 - **DMS PKINK**, nota projek: "Senarai semakan sebelum produksi" dan "Takrifkan Peringkat 2" belum ditanda siap.
 - **Komputer**, 2026-10-26: "entri Riot Vanguard dan servis vgc/vgk masih menunggu dibuang dengan PowerShell admin."
-- **Vault:** 6 nota masih dalam `0-Inbox` (cadangan pindah ke `3-Resources` belum diluluskan). `Templates/Nota Harian.md` belum ada `up: "[[Indeks Nota Harian]]"`, jadi nota harian baharu perlu ditambah sendiri atau templat dikemas kini.
+- **Vault:** 6 nota dalam `0-Inbox` dipindah ke `3-Resources` pada 2026-11-01 selepas ringkasan ini ditulis; Inbox kini kosong. `Templates/Nota Harian.md` belum ada `up: "[[Indeks Nota Harian]]"`, jadi nota harian baharu perlu ditambah sendiri atau templat dikemas kini.
 
 ## Statistik penyelenggaraan
 - Nota baharu minggu ini: **58** (4 nota harian, 28 nota selesai masalah, 18 nota sumber, 3 hab, 2 Areas, 1 projek, 1 prompt, 1 arkib), ditambah **5** yang dicipta dalam sesi penyelenggaraan ini (3 hab, indeks nota harian, ringkasan ini).
