@@ -2,6 +2,7 @@
 jenis: sumber
 topik: rangkaian, demo, Cloudflare, Laravel
 dicipta: 2026-10-28
+up: "[[Laravel]]"
 ---
 # Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba
 

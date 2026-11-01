@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, PowerShell
 dicipta: 2026-10-26
+up: "[[Laravel]]"
 ---
 # php artisan tinker tergantung bila diberi fail skrip
 

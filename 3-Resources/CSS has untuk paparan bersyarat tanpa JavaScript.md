@@ -2,6 +2,7 @@
 jenis: sumber
 topik: CSS
 dicipta: 2026-10-25
+up: "[[CSS dan UI Web]]"
 ---
 # CSS has untuk paparan bersyarat tanpa JavaScript
 

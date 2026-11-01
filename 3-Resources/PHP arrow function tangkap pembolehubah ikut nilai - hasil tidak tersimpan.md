@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PHP
 dicipta: 2026-10-26
+up: "[[Laravel]]"
 ---
 # PHP arrow function tangkap pembolehubah ikut nilai - hasil tidak tersimpan
 

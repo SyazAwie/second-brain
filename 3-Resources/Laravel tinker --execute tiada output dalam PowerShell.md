@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, PowerShell
 dicipta: 2026-10-25
+up: "[[Laravel]]"
 ---
 # Laravel tinker --execute tiada output dalam PowerShell
 

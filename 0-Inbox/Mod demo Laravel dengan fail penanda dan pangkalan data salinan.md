@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Laravel, demo, seni bina
 dicipta: 2026-10-28
+up: "[[Laravel]]"
 ---
 # Mod demo Laravel dengan fail penanda dan pangkalan data salinan
 

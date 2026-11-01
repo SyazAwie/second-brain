@@ -2,6 +2,7 @@
 jenis: sumber
 topik: OCR, AI tempatan, Ollama
 dicipta: 2026-10-26
+up: "[[OCR dan AI Tempatan]]"
 ---
 # GLM-OCR - model OCR penglihatan tempatan
 

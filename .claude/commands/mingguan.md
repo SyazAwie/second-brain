@@ -46,11 +46,11 @@ Kesan semua perkara berikut:
 
 4\. \*\*Nota yatim\*\*: nota tanpa sebarang pautan masuk atau keluar.
 
-5\. \*\*Frontmatter tidak lengkap\*\*: nota selesai masalah tanpa `up:` atau `topik:`, nota harian tanpa `up: "\[\[Nota Harian]]"`.
+5\. \*\*Frontmatter tidak lengkap\*\*: nota selesai masalah tanpa `up:` atau `topik:`, nota harian tanpa `up: "\[\[Indeks Nota Harian]]"`.
 
 6\. \*\*Hab yang hilang\*\*: kumpulan 3 atau lebih nota dengan tema sama tetapi tiada nota hab/MOC.
 
-7\. \*\*MOC tidak terkini\*\*: Laman Utama, Projek, Sumber, Selesai Masalah, Nota Harian yang tidak memaut ke nota berkaitan yang baharu.
+7\. \*\*MOC tidak terkini\*\*: Laman Utama, hab topik (Laravel, OCR dan AI Tempatan, Ujian Perisian, PowerShell dan Windows, CSS dan UI Web, Keselamatan Web), Indeks Nota Harian yang tidak memaut ke nota berkaitan yang baharu.
 
 8\. \*\*Salah letak folder\*\*: nota yang tidak berada dalam folder PARA yang sesuai (contoh: projek yang sudah tamat masih dalam Projek).
 
@@ -92,7 +92,7 @@ Laksanakan hanya apa yang diluluskan. Selepas selesai, sahkan semula tiada pauta
 
 Cipta nota `Ringkasan Mingguan YYYY-Www` (contoh: Ringkasan Mingguan 2026-W44) dalam folder yang sesuai mengikut CLAUDE.md, dengan:
 
-\- `up: "\[\[Nota Harian]]"` dalam frontmatter
+\- `up: "\[\[Indeks Nota Harian]]"` dalam frontmatter
 
 \- \*\*Apa yang saya kerjakan minggu ini\*\*: rumusan daripada nota harian, dikumpul ikut projek/topik, dengan \[\[pautan]] ke nota berkaitan
 
@@ -106,7 +106,7 @@ Cipta nota `Ringkasan Mingguan YYYY-Www` (contoh: Ringkasan Mingguan 2026-W44) d
 
 
 
-Pautkan nota ringkasan ini dari \[\[Nota Harian]].
+Pautkan nota ringkasan ini dari \[\[Indeks Nota Harian]].
 
 
 

@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell, Laravel, ujian perisian
 dicipta: 2026-10-28
+up: "[[PowerShell dan Windows]]"
 ---
 # PowerShell env kosong membuang pemboleh ubah, dan withServerVariables kekal dalam ujian Laravel
 

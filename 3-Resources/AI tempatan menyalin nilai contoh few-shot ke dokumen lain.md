@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: AI tempatan, Ollama, prompt
 dicipta: 2026-10-28
+up: "[[OCR dan AI Tempatan]]"
 ---
 # AI tempatan menyalin nilai contoh few-shot ke dokumen lain
 

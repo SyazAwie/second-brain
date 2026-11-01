@@ -28,11 +28,29 @@ Apa yang dikira "siap"?
 - [x] OCR Pantas & Tepat: AI penuh GPU, buang garisan kotak, Tarikh & Perkara oleh AI (PR #6, 2026-10-26)
 - [x] Tulisan tangan: laluan hibrid Tesseract → GLM-OCR + butang "Baca semula" (PR #7, 2026-10-26)
 - [x] Papan pemuka direka semula ikut peranan, responsif (PR #8, 2026-10-26)
+- [x] Dokumentasi projek: README 5.2 & 5.11, CLAUDE.md (PR #9, 2026-10-26)
+- [x] Persediaan produksi: pemohon tidak boleh sokong/lulus permohonan sendiri, locale BM + halaman ralat BM, SRI untuk CDN (PR #10, 2026-10-27)
+- [x] Semakan UI penuh desktop & telefon, termasuk paginasi rosak (PR #11, 2026-10-27)
+- [x] README ditulis semula & `.env.example` MySQL (PR #12, #13, 2026-10-27)
+- [x] Fasa K, T, S: sandaran automatik DB + fail ke OneDrive, log audit lebih lengkap, semakan integriti fail SHA-256 (PR #14–#16, 2026-10-27)
+- [x] Fasa P: tukar peranan aktif, kamera semasa muat naik, loceng notifikasi, Web Push (PR #17–#20, 2026-10-27)
+- [x] Fasa P kumpulan 1: Tong Sampah, Status Sistem, notifikasi emel, penapis Kelulusan, eksport CSV, carian teks OCR (PR #21, 2026-10-27)
+- [x] Fasa P kumpulan 2: pratonton + salinan bertera air, slip kelulusan ber-QR + halaman pengesahan awam (PR #22, 2026-10-28)
+- [x] Fasa P baki: sejarah permohonan, delegasi kelulusan, tempoh simpanan & pelupusan, 2FA, `ocr:nilai`, rekod pembetulan AI + few-shot (PR #23, 2026-10-28)
+- [x] Tukar peranan: satu peranan pada satu masa (PR #24, 2026-10-28)
+- [x] Fasa Keselamatan: pemeriksaan fail muat naik, Pusat Keselamatan, butang kecemasan, sandaran tahan ransomware, Pelan Tindak Balas Insiden (PR #25, 2026-10-28)
+- [x] Sidebar 4 kumpulan + favicon/ikon PWA logo PKINK (PR #26, 2026-10-28)
+- [x] Emel sistem berjenama (PR #27, 2026-10-28)
+- [x] Fasa D: Mod Demo, Mod Percubaan, Cloudflare Quick Tunnel + kod akses terowong (PR #28, 2026-10-28)
+- [ ] Uji demo di telefon sebenar melalui terowong (D6)
+- [ ] T2 queue
+- [ ] Fasa R dan Fasa H (serahan)
+- [ ] Tindakan pengerasan pelayan (dibuat sendiri)
 - [ ] Templat zon setiap medan + pengesan kotak ✓ untuk borang BD
 - [ ] Set ujian berlabel 30–50 dokumen untuk angka pembentangan PKINK
 - [ ] Senarai semakan sebelum produksi (rujuk `PROGRESS.md` bahagian 0.3)
-- [ ] Bahasa Melayu untuk mesej validasi dan halaman ralat
-- [ ] Kemas kini README.md
+- [x] Bahasa Melayu untuk mesej validasi dan halaman ralat (PR #10, 2026-10-27)
+- [x] Kemas kini README.md (PR #12, 2026-10-27)
 - [ ] Takrifkan Peringkat 2
 
 ## Nota dan keputusan
@@ -44,8 +62,9 @@ Apa yang dikira "siap"?
 - Semakan manusia sebelum simpan adalah wajib kerana AI tempatan boleh tersilap (lihat [[AI tempatan menyalin teks panduan prompt sebagai nilai medan]]).
 - Ujian automatik: 140 ujian (2026-10-25), guna SQLite dalam memori; DB sebenar tidak disentuh oleh ujian.
 - 2026-10-26: 209 ujian. OCR kini hibrid (lihat [[Laluan OCR hibrid Tesseract dan model penglihatan]]); ketepatan diukur dengan 7 dokumen ujian (data rekaan) dalam folder `Ujian_Borang_Diisi`.
+- 2026-10-28: 387 ujian. Kod 2FA melalui emel ditolak; kekal aplikasi authenticator + kod pemulihan (lihat [[Pengesahan dua faktor TOTP dalam Laravel]]).
 
 ## Pautan berkaitan
 - Area: [[Latihan Industri PKINK]]
-- Topik: [[Laravel]], [[Ujian Perisian]], [[OCR dan AI Tempatan]]
-- Nota harian: [[2026-10-25]], [[2026-10-26]]
+- Topik: [[Laravel]], [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[Keselamatan Web]], [[CSS dan UI Web]], [[PowerShell dan Windows]]
+- Nota harian: [[2026-10-25]], [[2026-10-26]], [[2026-10-27]], [[2026-10-28]]

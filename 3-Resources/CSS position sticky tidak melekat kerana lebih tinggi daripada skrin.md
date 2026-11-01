@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: CSS, Bootstrap
 dicipta: 2026-10-26
+up: "[[CSS dan UI Web]]"
 ---
 # CSS position sticky tidak melekat kerana lebih tinggi daripada skrin
 

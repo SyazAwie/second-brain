@@ -2,6 +2,7 @@
 jenis: sumber
 topik: keselamatan web, CDN
 dicipta: 2026-10-27
+up: "[[Keselamatan Web]]"
 ---
 # Subresource Integrity (SRI) untuk fail CDN
 

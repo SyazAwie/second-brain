@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell, git
 dicipta: 2026-10-26
+up: "[[PowerShell dan Windows]]"
 ---
 # Mesej git commit rosak dalam PowerShell 5.1
 
@@ -25,3 +27,5 @@ Tajuk commit dengan "petikan"
 Badan mesej.
 EOF
 ~~~
+
+Lihat juga: [[php -r gagal dalam PowerShell 5.1 kerana petikan berganda dibuang]] (punca yang sama, gejala berbeza)

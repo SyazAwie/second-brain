@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, ujian perisian
 dicipta: 2026-10-25
+up: "[[Ujian Perisian]]"
 ---
 # Laravel assertSessionHasErrors hilangkan ralat untuk permintaan seterusnya
 

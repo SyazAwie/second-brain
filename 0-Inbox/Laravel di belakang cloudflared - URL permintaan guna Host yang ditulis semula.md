@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, Cloudflare, ujian perisian
 dicipta: 2026-10-28
+up: "[[Laravel]]"
 ---
 # Laravel di belakang cloudflared: URL permintaan guna Host yang ditulis semula
 

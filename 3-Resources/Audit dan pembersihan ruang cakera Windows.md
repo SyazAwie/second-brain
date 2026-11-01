@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Windows, penyelenggaraan komputer
 dicipta: 2026-10-26
+up: "[[PowerShell dan Windows]]"
 ---
 # Audit dan pembersihan ruang cakera Windows
 

@@ -2,6 +2,7 @@
 jenis: sumber
 topik: keselamatan, sandaran, ransomware
 dicipta: 2026-10-28
+up: "[[Keselamatan Web]]"
 ---
 # Sandaran tahan ransomware (simpanan bertingkat dan luar talian)
 

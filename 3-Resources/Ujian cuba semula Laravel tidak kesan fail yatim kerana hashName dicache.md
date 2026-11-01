@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, ujian perisian
 dicipta: 2026-10-25
+up: "[[Ujian Perisian]]"
 ---
 # Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache
 

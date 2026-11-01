@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: OCR, Tesseract
 dicipta: 2026-10-26
+up: "[[OCR dan AI Tempatan]]"
 ---
 # Tesseract salah baca borang huruf dalam kotak - buang garisan dahulu
 

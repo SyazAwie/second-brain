@@ -2,6 +2,7 @@
 jenis: sumber
 topik: CSS, reka bentuk UI responsif
 dicipta: 2026-10-26
+up: "[[CSS dan UI Web]]"
 ---
 # Jadual responsif jadi senarai kad dengan data-label
 

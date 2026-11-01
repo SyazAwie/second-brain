@@ -2,6 +2,7 @@
 jenis: sumber
 topik: keselamatan web, muat naik fail
 dicipta: 2026-10-28
+up: "[[Keselamatan Web]]"
 ---
 # Pemeriksaan fail muat naik (antivirus, bom fail, CSP sandbox)
 

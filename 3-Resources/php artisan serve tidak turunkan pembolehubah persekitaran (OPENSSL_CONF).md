@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, Windows
 dicipta: 2026-10-27
+up: "[[Laravel]]"
 ---
 # php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)
 

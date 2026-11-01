@@ -2,6 +2,7 @@
 jenis: sumber
 topik: ujian perisian
 dicipta: 2026-10-25
+up: "[[Ujian Perisian]]"
 ---
 # Ujian mutasi manual
 

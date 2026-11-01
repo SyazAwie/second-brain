@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell, PHP
 dicipta: 2026-10-28
+up: "[[PowerShell dan Windows]]"
 ---
 # php -r gagal dalam PowerShell 5.1 kerana petikan berganda dibuang
 

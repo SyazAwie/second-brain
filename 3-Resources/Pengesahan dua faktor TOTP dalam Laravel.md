@@ -2,6 +2,7 @@
 jenis: sumber
 topik: keselamatan web, Laravel, 2FA
 dicipta: 2026-10-28
+up: "[[Keselamatan Web]]"
 ---
 # Pengesahan dua faktor TOTP dalam Laravel
 

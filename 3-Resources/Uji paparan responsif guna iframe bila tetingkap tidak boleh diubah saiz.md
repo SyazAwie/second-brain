@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: UI responsif, ujian paparan
 dicipta: 2026-10-26
+up: "[[CSS dan UI Web]]"
 ---
 # Uji paparan responsif guna iframe bila tetingkap tidak boleh diubah saiz
 

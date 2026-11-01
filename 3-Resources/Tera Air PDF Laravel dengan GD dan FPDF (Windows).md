@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, PHP GD, PDF
 dicipta: 2026-10-28
+up: "[[Laravel]]"
 ---
 # Tera Air PDF Laravel dengan GD dan FPDF (Windows)
 

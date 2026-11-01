@@ -14,4 +14,22 @@
 - 4-Archives: dah siap atau tak aktif
 
 ## Projek aktif
-- 
+- [[DMS PKINK - Sistem Arkib Digital]] (sasaran siap 2026-12-11)
+
+## Areas
+- [[Latihan Industri PKINK]]
+- [[Pengajian UiTM]]
+
+## Hab topik
+- [[Laravel]]
+- [[OCR dan AI Tempatan]]
+- [[Ujian Perisian]]
+- [[PowerShell dan Windows]]
+- [[CSS dan UI Web]]
+- [[Keselamatan Web]]
+
+## Nota harian
+- [[Indeks Nota Harian]]
+
+## Rujukan vault
+- [[Prompt berguna untuk Second Brain]]

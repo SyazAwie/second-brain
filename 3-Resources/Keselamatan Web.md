@@ -1,0 +1,28 @@
+---
+jenis: sumber
+topik: keselamatan web
+dicipta: 2026-11-01
+up: "[[Laman Utama]]"
+---
+# Keselamatan Web
+
+## Ringkasan dalam 3 ayat
+Amalan keselamatan yang dilaksanakan dalam projek [[DMS PKINK - Sistem Arkib Digital]], terutamanya semasa persediaan produksi (2026-10-27) dan Fasa Keselamatan (2026-10-28). Setiap nota menerangkan teknik umum yang boleh digunakan semula dalam projek lain. Nota ini ialah indeks; tambah pautan baharu setiap kali ada nota keselamatan baharu.
+
+## Perkara penting
+- **Pelayar dan CDN**
+  - [[Subresource Integrity (SRI) untuk fail CDN]]
+- **Data dan eksport**
+  - [[Suntikan formula CSV (CSV injection)]]
+- **Pengesahan dan dokumen**
+  - [[Pengesahan dua faktor TOTP dalam Laravel]]
+  - [[Kod pengesahan HMAC untuk dokumen bercetak ber-QR]]
+- **Fail dan sandaran**
+  - [[Pemeriksaan fail muat naik (antivirus, bom fail, CSP sandbox)]]
+  - [[Sandaran tahan ransomware (simpanan bertingkat dan luar talian)]]
+- **Akses awam semasa demo**
+  - [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]] (bahagian keselamatan: kod akses, jangan percayai header daripada IP lain)
+- Lihat juga: [[Laravel]]
+
+## Sumber asal
+- https://cheatsheetseries.owasp.org

@@ -1,0 +1,33 @@
+---
+jenis: sumber
+topik: PowerShell, Windows
+dicipta: 2026-11-01
+up: "[[Laman Utama]]"
+---
+# PowerShell dan Windows
+
+## Ringkasan dalam 3 ayat
+Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masalah berpunca daripada cara ia menghantar argumen kepada program luar serta alias terbinanya. Nota ini ialah indeks kepada masalah PowerShell, Git Bash dan penyelenggaraan Windows yang pernah diselesaikan. Pengajaran berulang: untuk kod yang ada petikan, tulis ke fail skrip dan jalankan fail itu.
+
+## Perkara penting
+- **PowerShell 5.1: petikan dan argumen**
+  - [[Mesej git commit rosak dalam PowerShell 5.1]]
+  - [[php -r gagal dalam PowerShell 5.1 kerana petikan berganda dibuang]]
+  - [[Laravel tinker --execute tiada output dalam PowerShell]]
+  - [[php artisan tinker tergantung bila diberi fail skrip]]
+- **Skrip PowerShell**
+  - [[PowerShell - fungsi Del ditindih alias terbina]]
+  - [[PowerShell env kosong membuang pemboleh ubah dan withServerVariables kekal dalam ujian Laravel]]
+  - [[Get-ItemProperty gagal Specified cast is not valid pada kunci Uninstall]]
+- **Pemboleh ubah persekitaran Windows**
+  - [[Web Push Laravel di Windows (OPENSSL_CONF)]]
+  - [[php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)]]
+- **Git Bash dan Task Scheduler**
+  - [[Task Scheduler Laravel dari Claude Code (Git Bash)]]
+- **Penyelenggaraan komputer**
+  - [[App masih dalam senarai Installed apps walaupun fail sudah dipadam]]
+  - [[Audit dan pembersihan ruang cakera Windows]]
+- Lihat juga: [[Laravel]]
+
+## Sumber asal
+- https://learn.microsoft.com/powershell

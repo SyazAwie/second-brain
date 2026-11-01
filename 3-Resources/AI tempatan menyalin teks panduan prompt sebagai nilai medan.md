@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: AI tempatan, Ollama, prompt
 dicipta: 2026-10-25
+up: "[[OCR dan AI Tempatan]]"
 ---
 # AI tempatan menyalin teks panduan prompt sebagai nilai medan
 

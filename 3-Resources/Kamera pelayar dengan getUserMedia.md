@@ -2,6 +2,7 @@
 jenis: sumber
 topik: web, JavaScript, kamera
 dicipta: 2026-10-27
+up: "[[CSS dan UI Web]]"
 ---
 # Kamera pelayar dengan getUserMedia
 

@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: MySQL, Laravel, ujian perisian
 dicipta: 2026-10-28
+up: "[[Laravel]]"
 ---
 # MySQL TIMESTAMP gagal untuk tarikh selepas 2038
 

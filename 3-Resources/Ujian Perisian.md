@@ -2,6 +2,7 @@
 jenis: sumber
 topik: ujian perisian
 dicipta: 2026-10-25
+up: "[[Laman Utama]]"
 ---
 # Ujian Perisian
 
@@ -17,7 +18,12 @@ Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak ros
   - [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]: simulasi yang tidak meniru keadaan sebenar.
   - [[Laravel assertSessionHasErrors hilangkan ralat untuk permintaan seterusnya]]: artifak ujian, bukan pepijat aplikasi.
   - [[PHPUnit 12 dataProvider docblock tidak berfungsi]]: anotasi lama tidak lagi disokong.
-- Lihat juga: [[Laravel]]
+  - [[PowerShell env kosong membuang pemboleh ubah dan withServerVariables kekal dalam ujian Laravel]]: `withServerVariables()` kekal untuk semua permintaan seterusnya dalam ujian yang sama.
+  - [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]]: lulus ujian SQLite tidak menjamin lulus di MySQL.
+  - [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]]: ujian dengan laluan relatif tidak meniru Host sebenar; dikesan oleh ujian mutasi.
+- **Teknik khusus**
+  - [[Emel Laravel berjenama dengan logo dibenam (CID)]]: uji emel tanpa menghantar (mailer `array`).
+- Lihat juga: [[Laravel]], [[CSS dan UI Web]]
 
 ## Sumber asal
 - https://docs.phpunit.de

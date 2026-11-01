@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Windows, registry, penyelenggaraan komputer
 dicipta: 2026-10-26
+up: "[[PowerShell dan Windows]]"
 ---
 # App masih dalam senarai Installed apps walaupun fail sudah dipadam
 

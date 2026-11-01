@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, Herd, nginx
 dicipta: 2026-10-28
+up: "[[Laravel]]"
 ---
 # Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama
 

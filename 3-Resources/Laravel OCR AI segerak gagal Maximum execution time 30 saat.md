@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, PHP, OCR
 dicipta: 2026-10-25
+up: "[[Laravel]]"
 ---
 # Laravel OCR AI segerak gagal Maximum execution time 30 saat
 

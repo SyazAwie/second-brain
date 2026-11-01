@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PHPUnit, ujian perisian
 dicipta: 2026-10-25
+up: "[[Ujian Perisian]]"
 ---
 # PHPUnit 12 dataProvider docblock tidak berfungsi
 

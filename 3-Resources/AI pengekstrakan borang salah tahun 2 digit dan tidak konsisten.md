@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: AI tempatan, Ollama, prompt
 dicipta: 2026-10-26
+up: "[[OCR dan AI Tempatan]]"
 ---
 # AI pengekstrakan borang salah tahun 2 digit dan tidak konsisten
 

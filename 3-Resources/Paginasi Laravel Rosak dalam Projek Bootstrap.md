@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, Bootstrap
 dicipta: 2026-10-27
+up: "[[Laravel]]"
 ---
 # Paginasi Laravel Rosak dalam Projek Bootstrap
 

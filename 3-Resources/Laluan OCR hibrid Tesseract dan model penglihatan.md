@@ -2,6 +2,7 @@
 jenis: sumber
 topik: OCR, reka bentuk sistem
 dicipta: 2026-10-26
+up: "[[OCR dan AI Tempatan]]"
 ---
 # Laluan OCR hibrid Tesseract dan model penglihatan
 

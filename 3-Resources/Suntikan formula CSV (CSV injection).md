@@ -2,6 +2,7 @@
 jenis: sumber
 topik: keselamatan web, eksport data
 dicipta: 2026-10-27
+up: "[[Keselamatan Web]]"
 ---
 # Suntikan formula CSV (CSV injection)
 

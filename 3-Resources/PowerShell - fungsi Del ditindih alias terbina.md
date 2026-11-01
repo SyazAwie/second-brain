@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell
 dicipta: 2026-10-26
+up: "[[PowerShell dan Windows]]"
 ---
 # PowerShell - fungsi Del ditindih alias terbina
 

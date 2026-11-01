@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Ollama, GPU, AI tempatan
 dicipta: 2026-10-26
+up: "[[OCR dan AI Tempatan]]"
 ---
 # Ollama lambat kerana model separuh di CPU - num_gpu 99
 

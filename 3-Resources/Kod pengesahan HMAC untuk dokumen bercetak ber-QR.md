@@ -2,6 +2,7 @@
 jenis: sumber
 topik: keselamatan web, kriptografi, PDF
 dicipta: 2026-10-28
+up: "[[Keselamatan Web]]"
 ---
 # Kod pengesahan HMAC untuk dokumen bercetak ber-QR
 

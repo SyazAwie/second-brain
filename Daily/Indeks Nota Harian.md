@@ -1,0 +1,23 @@
+---
+jenis: sumber
+topik: nota harian, indeks
+dicipta: 2026-11-01
+up: "[[Laman Utama]]"
+---
+# Indeks Nota Harian
+
+## Ringkasan dalam 3 ayat
+Indeks semua nota harian dan ringkasan mingguan dalam folder Daily. Setiap nota harian memaut balik ke sini melalui `up: "[[Indeks Nota Harian]]"`. Ringkasan mingguan dicipta setiap minggu oleh arahan `/mingguan`.
+
+## Ringkasan mingguan
+- [[Ringkasan Mingguan 2026-W44]] (25 Okt – 1 Nov 2026)
+
+## Nota harian
+### Oktober 2026
+- [[2026-10-25]]
+- [[2026-10-26]]
+- [[2026-10-27]]
+- [[2026-10-28]]
+
+## Sumber asal
+- Templat: `Templates/Nota Harian.md`

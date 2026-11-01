@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Laravel, emel, notifikasi
 dicipta: 2026-10-28
+up: "[[Laravel]]"
 ---
 # Emel Laravel berjenama dengan logo dibenam (CID)
 

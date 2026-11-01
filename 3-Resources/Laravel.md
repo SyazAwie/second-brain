@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Laravel
 dicipta: 2026-10-25
+up: "[[Laman Utama]]"
 ---
 # Laravel
 
@@ -14,18 +15,37 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
   - [[php artisan tinker tergantung bila diberi fail skrip]]
   - [[Laravel OCR AI segerak gagal Maximum execution time 30 saat]]
   - [[Mesej git commit rosak dalam PowerShell 5.1]]
+  - [[php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)]]
+  - [[Task Scheduler Laravel dari Claude Code (Git Bash)]]
 - **PHP**
   - [[PHP arrow function tangkap pembolehubah ikut nilai - hasil tidak tersimpan]]
+  - [[Tera Air PDF Laravel dengan GD dan FPDF (Windows)]]
+  - [[Favicon dan ikon PWA daripada satu logo dengan PHP GD]]
+- **Pangkalan data**
+  - [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]]
 - **Ujian (PHPUnit)**
   - [[PHPUnit 12 dataProvider docblock tidak berfungsi]]
   - [[Laravel assertSessionHasErrors hilangkan ralat untuk permintaan seterusnya]]
   - [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]
+  - [[PowerShell env kosong membuang pemboleh ubah dan withServerVariables kekal dalam ujian Laravel]]
 - **Blade dan borang**
   - [[CSS has untuk paparan bersyarat tanpa JavaScript]]
   - [[CSS position sticky tidak melekat kerana lebih tinggi daripada skrin]]
   - [[Jadual responsif jadi senarai kad dengan data-label]]
   - [[Uji paparan responsif guna iframe bila tetingkap tidak boleh diubah saiz]]
-- Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]]
+  - [[Paginasi Laravel Rosak dalam Projek Bootstrap]]
+- **Emel dan notifikasi**
+  - [[Emel Laravel berjenama dengan logo dibenam (CID)]]
+  - [[Web Push Laravel di Windows (OPENSSL_CONF)]]
+- **Keselamatan**
+  - [[Pengesahan dua faktor TOTP dalam Laravel]]
+  - Teknik lain: lihat [[Keselamatan Web]]
+- **Herd, demo dan terowong**
+  - [[Mod demo Laravel dengan fail penanda dan pangkalan data salinan]]
+  - [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]]
+  - [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]]
+  - [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]]
+- Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]]
 
 ## Sumber asal
 - https://laravel.com/docs

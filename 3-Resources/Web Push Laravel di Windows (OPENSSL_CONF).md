@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, Web Push, Windows
 dicipta: 2026-10-27
+up: "[[Laravel]]"
 ---
 # Web Push Laravel di Windows (OPENSSL_CONF)
 

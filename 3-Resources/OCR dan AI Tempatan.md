@@ -2,6 +2,7 @@
 jenis: sumber
 topik: OCR dan AI
 dicipta: 2026-10-25
+up: "[[Laman Utama]]"
 ---
 # OCR dan AI Tempatan
 
@@ -20,6 +21,7 @@ OCR (Tesseract, dengan Poppler untuk menukar PDF kepada imej) membaca teks darip
   - [[Tesseract salah baca borang huruf dalam kotak - buang garisan dahulu]]: buang garisan nipis sebelum OCR, pilih hasil terbaik.
   - [[Ollama lambat kerana model separuh di CPU - num_gpu 99]]: muatkan seluruh model ke GPU.
   - [[AI pengekstrakan borang salah tahun 2 digit dan tidak konsisten]]: normalkan tarikh secara deterministik, suhu 0.
+  - [[AI tempatan menyalin nilai contoh few-shot ke dokumen lain]]: contoh few-shot hanya senaraikan nilai SALAH, jangan masukkan nilai betul.
 - **Pemerhatian**
   - Borang kosong menghasilkan hingar (label borang, tarikh rekaan); ketepatan perlu diuji dengan borang yang sudah diisi.
 - Digunakan dalam: [[DMS PKINK - Sistem Arkib Digital]]

@@ -2,6 +2,7 @@
 jenis: sumber
 topik: web, ikon, PWA, PHP GD
 dicipta: 2026-10-28
+up: "[[CSS dan UI Web]]"
 ---
 # Favicon dan ikon PWA daripada satu logo dengan PHP GD
 

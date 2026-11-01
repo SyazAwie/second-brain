@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Windows, Task Scheduler, Git Bash, Laravel
 dicipta: 2026-10-27
+up: "[[PowerShell dan Windows]]"
 ---
 # Task Scheduler Laravel dari Claude Code (Git Bash)
 

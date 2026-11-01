@@ -2,6 +2,7 @@
 jenis: sumber
 topik: alat baris arahan
 dicipta: 2026-10-25
+up: "[[OCR dan AI Tempatan]]"
 ---
 # pdfseparate pecah PDF ikut muka surat
 

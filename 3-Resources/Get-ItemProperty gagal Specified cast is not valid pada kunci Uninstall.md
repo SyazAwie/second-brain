@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell, registry
 dicipta: 2026-10-26
+up: "[[PowerShell dan Windows]]"
 ---
 # Get-ItemProperty gagal Specified cast is not valid pada kunci Uninstall
 
