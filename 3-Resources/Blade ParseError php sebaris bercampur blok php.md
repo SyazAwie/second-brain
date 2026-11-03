@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Laravel, Blade
 dicipta: 2026-11-02
+up: "[[Laravel]]"
 ---
 # Blade ParseError php sebaris bercampur blok php
 

@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PHPUnit, FPDF
 dicipta: 2026-11-02
+up: "[[Ujian Perisian]]"
 ---
 # Ujian PDF FPDF gagal rawak kerana regex stream
 

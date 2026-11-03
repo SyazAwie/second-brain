@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell, UTF-8
 dicipta: 2026-11-02
+up: "[[PowerShell dan Windows]]"
 ---
 # PowerShell 5.1 merosakkan aksara UTF-8 (mojibake)
 

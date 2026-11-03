@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Android, WhatsApp, SQLite
 dicipta: 2026-11-03
+up: "[[Android dan Telefon]]"
 ---
 # WhatsApp Android auto tutup - database corrupt
 

@@ -2,6 +2,7 @@
 jenis: sumber
 topik: draw.io, ERD
 dicipta: 2026-11-02
+up: "[[Laravel]]"
 ---
 # Jana fail draw.io ERD daripada skema MySQL
 

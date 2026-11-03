@@ -2,6 +2,7 @@
 jenis: sumber
 topik: PDF, HTML, CSS cetakan
 dicipta: 2026-11-02
+up: "[[CSS dan UI Web]]"
 ---
 # Chrome headless print-to-pdf untuk dokumen bercetak
 

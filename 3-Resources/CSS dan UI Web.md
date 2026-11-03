@@ -23,6 +23,8 @@ Teknik CSS dan antara muka web yang digunakan dalam borang dan papan pemuka proj
   - [[Chrome headless print-to-pdf untuk dokumen bercetak]]: `@page`, halaman bernama, nombor halaman.
   - [[Mermaid dalam tag pre kehilangan baris baharu br]]
   - [[Graphviz dalam pelayar dengan viz.js untuk ERD]]
+- **Hosting laman web (2026-11-01)**
+  - [[Pindah laman Netlify dengan fungsi berjadual ke cPanel]]: Netlify Functions berjadual diganti Cron Job cPanel.
 - Lihat juga: [[Laravel]] (paginasi Bootstrap), [[Ujian Perisian]]
 
 ## Sumber asal

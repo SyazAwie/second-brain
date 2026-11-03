@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Mermaid, HTML
 dicipta: 2026-11-02
+up: "[[CSS dan UI Web]]"
 ---
 # Mermaid dalam tag pre kehilangan baris baharu br
 

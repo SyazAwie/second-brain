@@ -2,6 +2,7 @@
 jenis: sumber
 topik: OCR, Tesseract
 dicipta: 2026-11-02
+up: "[[OCR dan AI Tempatan]]"
 ---
 # Ukur dahulu sebelum menukar bahasa Tesseract
 

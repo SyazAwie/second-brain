@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Android, ADB, tar
 dicipta: 2026-11-03
+up: "[[Android dan Telefon]]"
 ---
 # Salin folder besar Android guna tar melalui adb
 

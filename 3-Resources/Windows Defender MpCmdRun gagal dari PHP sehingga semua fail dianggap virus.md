@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Windows Defender, PHP
 dicipta: 2026-11-03
+up: "[[PowerShell dan Windows]]"
 ---
 # Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus
 

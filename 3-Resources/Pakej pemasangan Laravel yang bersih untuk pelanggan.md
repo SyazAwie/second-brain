@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Laravel, pemasangan, penghantaran projek
 dicipta: 2026-11-02
+up: "[[Laravel]]"
 ---
 # Pakej pemasangan Laravel yang bersih untuk pelanggan
 

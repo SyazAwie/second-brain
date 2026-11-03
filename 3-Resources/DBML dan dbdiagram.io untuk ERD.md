@@ -2,6 +2,7 @@
 jenis: sumber
 topik: pangkalan data, ERD
 dicipta: 2026-11-02
+up: "[[Laravel]]"
 ---
 # DBML dan dbdiagram.io untuk ERD
 

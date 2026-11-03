@@ -2,6 +2,7 @@
 jenis: sumber
 topik: hosting, cPanel, Netlify, cron
 dicipta: 2026-11-01
+up: "[[CSS dan UI Web]]"
 ---
 # Pindah laman Netlify dengan fungsi berjadual ke cPanel
 

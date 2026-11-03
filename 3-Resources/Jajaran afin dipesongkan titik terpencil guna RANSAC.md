@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: OCR, imej, RANSAC
 dicipta: 2026-11-03
+up: "[[OCR dan AI Tempatan]]"
 ---
 # Jajaran afin dipesongkan titik terpencil guna RANSAC
 

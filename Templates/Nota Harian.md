@@ -1,3 +1,8 @@
+---
+up: "[[Indeks Nota Harian]]"
+projek: 
+minggu: 
+---
 # {{date:dddd, D MMMM YYYY}}
 
 ## Fokus hari ini

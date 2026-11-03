@@ -2,6 +2,7 @@
 jenis: sumber
 topik: pangkalan data, ERD, Graphviz
 dicipta: 2026-11-02
+up: "[[Laravel]]"
 ---
 # Graphviz dalam pelayar dengan viz.js untuk ERD
 

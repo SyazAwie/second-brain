@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Android, ADB
 dicipta: 2026-11-03
+up: "[[Android dan Telefon]]"
 ---
 # ADB - Android Debug Bridge
 

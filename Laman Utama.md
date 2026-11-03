@@ -27,6 +27,7 @@
 - [[PowerShell dan Windows]]
 - [[CSS dan UI Web]]
 - [[Keselamatan Web]]
+- [[Android dan Telefon]]
 
 ## Nota harian
 - [[Indeks Nota Harian]]

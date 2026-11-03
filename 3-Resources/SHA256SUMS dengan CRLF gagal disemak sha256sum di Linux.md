@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Linux, CRLF, sha256sum
 dicipta: 2026-11-02
+up: "[[PowerShell dan Windows]]"
 ---
 # SHA256SUMS dengan CRLF gagal disemak sha256sum di Linux
 

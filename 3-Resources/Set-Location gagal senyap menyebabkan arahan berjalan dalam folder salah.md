@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell
 dicipta: 2026-11-02
+up: "[[PowerShell dan Windows]]"
 ---
 # Set-Location gagal senyap menyebabkan arahan berjalan dalam folder salah
 
