@@ -67,7 +67,9 @@ Apa yang dikira "siap"?
 - 2026-11-01: 439 ujian. OCR/AI kini di latar melalui queue (lihat [[Queue Laravel database untuk kerja OCR berat]]); ketepatan 4 borang BD 70% → 83% melalui tanda visual dan templat borang kosong (lihat [[Mengesan kotak tanda dan potongan pada borang imbasan dengan PHP GD]], [[Bezakan teks bercetak borang dengan isian menggunakan templat kosong]]). Penapis AI mesti sempit: membuang nilai sebenar lebih teruk daripada terlepas nilai rekaan.
 - 2026-10-28: 387 ujian. Kod 2FA melalui emel ditolak; kekal aplikasi authenticator + kod pemulihan (lihat [[Pengesahan dua faktor TOTP dalam Laravel]]).
 
+- 2026-11-02: **Fasa H siap**: pakej pemasangan UAT (zip + DB + manual pengguna PDF + panduan pemasangan Windows/Linux), PR #41 tag `v1.0.0`; Panduan Ujian di Komputer Riba untuk SV, PR #42 tag `v1.0.1`; PDF Carta Alir Sistem dan PDF ERD (27 jadual) untuk SV. 479 ujian. Bahasa OCR kekal `eng` selepas diukur. Lihat [[Pakej pemasangan Laravel yang bersih untuk pelanggan]], [[Ukur dahulu sebelum menukar bahasa Tesseract]], [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]], [[Set-Location gagal senyap menyebabkan arahan berjalan dalam folder salah]], [[Graphviz dalam pelayar dengan viz.js untuk ERD]].
+
 ## Pautan berkaitan
 - Area: [[Latihan Industri PKINK]]
 - Topik: [[Laravel]], [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[Keselamatan Web]], [[CSS dan UI Web]], [[PowerShell dan Windows]]
-- Nota harian: [[2026-10-25]], [[2026-10-26]], [[2026-10-27]], [[2026-10-28]], [[2026-11-01]]
+- Nota harian: [[2026-10-25]], [[2026-10-26]], [[2026-10-27]], [[2026-10-28]], [[2026-11-01]], [[2026-11-02]]

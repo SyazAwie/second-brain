@@ -49,6 +49,11 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
   - [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]]
   - [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]]
   - [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]]
+- **Pakej, dokumentasi dan pangkalan data (2026-11-02)**
+  - [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]
+  - [[Chrome headless print-to-pdf untuk dokumen bercetak]]
+  - [[DBML dan dbdiagram.io untuk ERD]], [[Jana fail draw.io ERD daripada skema MySQL]], [[Graphviz dalam pelayar dengan viz.js untuk ERD]]
+  - [[Blade ParseError php sebaris bercampur blok php]], [[Blade ParseError tag komponen dalam komen CSS]]
 - Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]]
 
 ## Sumber asal

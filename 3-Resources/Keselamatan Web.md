@@ -22,6 +22,9 @@ Amalan keselamatan yang dilaksanakan dalam projek [[DMS PKINK - Sistem Arkib Dig
   - [[Sandaran tahan ransomware (simpanan bertingkat dan luar talian)]]
 - **Akses awam semasa demo**
   - [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]] (bahagian keselamatan: kod akses, jangan percayai header daripada IP lain)
+- **Antivirus dan pakej (2026-11-02)**
+  - [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]]: kod keluar 2 bukan semestinya virus.
+  - [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]: tiada rahsia dalam zip, checksum SHA-256.
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

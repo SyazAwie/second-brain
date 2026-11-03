@@ -28,6 +28,11 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
 - **Penyelenggaraan komputer**
   - [[App masih dalam senarai Installed apps walaupun fail sudah dipadam]]
   - [[Audit dan pembersihan ruang cakera Windows]]
+- **Skrip dan fail (2026-11-02)**
+  - [[Set-Location gagal senyap menyebabkan arahan berjalan dalam folder salah]]: guna `-ErrorAction Stop` dan laluan penuh.
+  - [[PowerShell 5.1 merosakkan aksara UTF-8 (mojibake)]]
+  - [[SHA256SUMS dengan CRLF gagal disemak sha256sum di Linux]]
+  - [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]]
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

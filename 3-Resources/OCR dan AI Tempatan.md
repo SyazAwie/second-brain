@@ -28,6 +28,9 @@ OCR (Tesseract, dengan Poppler untuk menukar PDF kepada imej) membaca teks darip
 - **Pemerhatian**
   - Borang kosong menghasilkan hingar (label borang, tarikh rekaan); ketepatan perlu diuji dengan borang yang sudah diisi.
 - Digunakan dalam: [[DMS PKINK - Sistem Arkib Digital]]
+- **Ketepatan dan penjajaran (2026-11-02)**
+  - [[Ukur dahulu sebelum menukar bahasa Tesseract]]: `eng` 45/52 lawan `msa+eng` 38/52.
+  - [[Jajaran afin dipesongkan titik terpencil guna RANSAC]]: jajar imbasan dengan templat borang.
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

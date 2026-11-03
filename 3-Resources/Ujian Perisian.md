@@ -23,6 +23,9 @@ Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak ros
   - [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]]: ujian dengan laluan relatif tidak meniru Host sebenar; dikesan oleh ujian mutasi.
 - **Teknik khusus**
   - [[Emel Laravel berjenama dengan logo dibenam (CID)]]: uji emel tanpa menghantar (mailer `array`).
+- **Ujian PDF dan pemasangan (2026-11-02)**
+  - [[Ujian PDF FPDF gagal rawak kerana regex stream]]
+  - [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]: uji pemasangan baharu ikut panduan secara literal.
 - Lihat juga: [[Laravel]], [[CSS dan UI Web]]
 
 ## Sumber asal

@@ -19,6 +19,10 @@ Teknik CSS dan antara muka web yang digunakan dalam borang dan papan pemuka proj
 - **Ikon dan API pelayar**
   - [[Favicon dan ikon PWA daripada satu logo dengan PHP GD]]
   - [[Kamera pelayar dengan getUserMedia]]
+- **Cetakan dan rajah (2026-11-02)**
+  - [[Chrome headless print-to-pdf untuk dokumen bercetak]]: `@page`, halaman bernama, nombor halaman.
+  - [[Mermaid dalam tag pre kehilangan baris baharu br]]
+  - [[Graphviz dalam pelayar dengan viz.js untuk ERD]]
 - Lihat juga: [[Laravel]] (paginasi Bootstrap), [[Ujian Perisian]]
 
 ## Sumber asal
