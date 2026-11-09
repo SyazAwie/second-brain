@@ -21,7 +21,7 @@ Untuk inventori projek, cari folder `.git` dahulu, kemudian cari fail penanda pr
   - `git -C "<folder>" remote get-url origin`: repo GitHub mana yang dipautkan
   - `git -C "<folder>" log -1 --format='%ad %s' --date=short`: commit terakhir
   - `git -C "<folder>" status --porcelain | wc -l`: bilangan perubahan belum commit
-- **Senarai repo GitHub termasuk repo peribadi:** `gh repo list <user> --json ... --jq ...`. API awam `api.github.com/users/<user>/repos` hanya tunjuk repo awam. Dalam PowerShell 5.1, elakkan `ConvertFrom-Json`; lihat [[PowerShell 5.1 ConvertFrom-Json papar System.Object[] untuk tatasusunan JSON]].
+- **Senarai repo GitHub termasuk repo peribadi:** `gh repo list <user> --json ... --jq ...`. API awam `api.github.com/users/<user>/repos` hanya tunjuk repo awam. Dalam PowerShell 5.1, elakkan `ConvertFrom-Json`; lihat [[PowerShell 5.1 ConvertFrom-Json papar System.Object untuk tatasusunan JSON]].
 - Jangan buka folder data peribadi semasa imbasan.
 
 ## Sumber asal

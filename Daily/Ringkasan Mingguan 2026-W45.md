@@ -39,7 +39,7 @@ Julat: Isnin 2 Nov hingga Isnin 9 Nov 2026. Nota harian yang ada: [[2026-11-02]]
 - [[Set-Location gagal senyap menyebabkan arahan berjalan dalam folder salah]]
 - [[SHA256SUMS dengan CRLF gagal disemak sha256sum di Linux]]
 - [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]]
-- [[PowerShell 5.1 ConvertFrom-Json papar System.Object[] untuk tatasusunan JSON]]
+- [[PowerShell 5.1 ConvertFrom-Json papar System.Object untuk tatasusunan JSON]]
 - [[XAMPP MariaDB tersangkut kerana multi-master.info rosak]]
 
 ### [[Laravel]] (2)
@@ -72,7 +72,7 @@ Dipetik daripada nota; status selepas tarikh nota tidak dicatat.
 - **WhatsApp**, 2026-11-03: "Baki gambar, video dan dokumen (~23 GB) masih dalam laptop untuk dipulangkan kemudian."
 - **Inventori projek**, 2026-11-09: commit atau buang perubahan dalam `cybersec-toolkit` (9) dan `smart-lawn-mower` (6); tentukan salinan FYPManagement terkini; kenal pasti klon git sebenar `dms-pkink`; kemas kini remote MyPortfolio; muat naik projek FYP dan AI ke GitHub; pertimbang README profil GitHub.
 - **Komputer**, dari W44 (2026-10-26): "entri Riot Vanguard dan servis vgc/vgk masih menunggu dibuang dengan PowerShell admin." Tiada kemas kini minggu ini.
-- **Vault:** nama nota *PowerShell 5.1 ConvertFrom-Json papar System.Object[]…* mengandungi `[ ]`. Obsidian tidak menyokong aksara ini dalam pautan, jadi cadangan namakan semula menunggu kelulusan.
+- ~~**Vault:** nama nota ConvertFrom-Json mengandungi `[ ]`~~ — selesai 2026-11-09: dinamakan semula kepada [[PowerShell 5.1 ConvertFrom-Json papar System.Object untuk tatasusunan JSON]].
 
 ## Statistik penyelenggaraan
 - Nota baharu minggu ini: **28** (3 nota harian, 12 nota selesai masalah, 13 nota sumber termasuk hab [[Android dan Telefon]]), ditambah **2** yang dicipta dalam sesi penyelenggaraan ini (hab [[Rajah dan ERD]] dan ringkasan ini).
