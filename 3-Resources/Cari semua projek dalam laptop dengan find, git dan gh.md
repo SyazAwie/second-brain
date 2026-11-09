@@ -2,6 +2,7 @@
 jenis: sumber
 topik: git, github, inventori projek
 dicipta: 2026-11-09
+up: "[[Senarai Projek - Laptop dan GitHub]]"
 ---
 # Cari semua projek dalam laptop dengan find, git dan gh
 

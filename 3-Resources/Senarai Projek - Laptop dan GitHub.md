@@ -2,6 +2,7 @@
 jenis: sumber
 topik: portfolio, projek
 dicipta: 2026-11-09
+up: "[[Laman Utama]]"
 ---
 # Senarai Projek - Laptop dan GitHub
 

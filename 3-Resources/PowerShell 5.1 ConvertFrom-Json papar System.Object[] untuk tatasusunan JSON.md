@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: PowerShell, JSON, gh
 dicipta: 2026-11-09
+up: "[[PowerShell dan Windows]]"
 ---
 # PowerShell 5.1 ConvertFrom-Json papar System.Object[] untuk tatasusunan JSON
 

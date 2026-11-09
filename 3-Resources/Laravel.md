@@ -18,6 +18,7 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
   - [[php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)]]
   - [[Task Scheduler Laravel dari Claude Code (Git Bash)]]
   - [[Worker queue Laravel di Windows - tugas log masuk dan kunci tersangkut]]
+  - [[XAMPP MariaDB tersangkut kerana multi-master.info rosak]]: laman Laravel 504 kerana sambungan DB tersangkut.
 - **Queue**
   - [[Queue Laravel database untuk kerja OCR berat]]
 - **PHP**
@@ -52,7 +53,7 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
 - **Pakej, dokumentasi dan pangkalan data (2026-11-02)**
   - [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]
   - [[Chrome headless print-to-pdf untuk dokumen bercetak]]
-  - [[DBML dan dbdiagram.io untuk ERD]], [[Jana fail draw.io ERD daripada skema MySQL]], [[Graphviz dalam pelayar dengan viz.js untuk ERD]]
+  - [[DBML dan dbdiagram.io untuk ERD]], [[Jana fail draw.io ERD daripada skema MySQL]], [[Graphviz dalam pelayar dengan viz.js untuk ERD]] (hab: [[Rajah dan ERD]])
   - [[Blade ParseError php sebaris bercampur blok php]], [[Blade ParseError tag komponen dalam komen CSS]]
 - Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]]
 

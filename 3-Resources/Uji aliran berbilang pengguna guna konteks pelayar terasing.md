@@ -2,6 +2,7 @@
 jenis: sumber
 topik: ujian, pelayar, Chrome DevTools MCP, aliran kelulusan
 dicipta: 2026-11-03
+up: "[[Ujian Perisian]]"
 ---
 # Uji aliran berbilang pengguna guna konteks pelayar terasing
 

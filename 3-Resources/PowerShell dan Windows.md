@@ -33,6 +33,9 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[PowerShell 5.1 merosakkan aksara UTF-8 (mojibake)]]
   - [[SHA256SUMS dengan CRLF gagal disemak sha256sum di Linux]]
   - [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]]
+- **JSON dan XAMPP (2026-11-09)**
+  - [[PowerShell 5.1 ConvertFrom-Json papar System.Object[] untuk tatasusunan JSON]]: guna `--jq` atau balut dalam kurungan.
+  - [[XAMPP MariaDB tersangkut kerana multi-master.info rosak]]: 504 walaupun `mysqld` hidup.
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

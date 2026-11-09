@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Claude Code, AI
 dicipta: 2026-11-09
+up: "[[Prompt berguna untuk Second Brain]]"
 ---
 # Tahap effort Claude
 

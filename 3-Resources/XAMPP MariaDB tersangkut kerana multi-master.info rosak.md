@@ -1,8 +1,12 @@
 ---
 jenis: penyelesaian
+topik: XAMPP, MariaDB, MySQL, Windows
 dicipta: 2026-11-09
+up: "[[PowerShell dan Windows]]"
 ---
 # XAMPP MariaDB tersangkut kerana multi-master.info rosak
+
+Berkaitan: [[PowerShell dan Windows]] · [[Laravel]] · [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]]
 
 ## Masalah
 Laman Laravel (Herd/nginx) keluar **504 Gateway Timeout**. Proses `mysqld` hidup dan port 3306 mendengar, tetapi semua sambungan baharu tersangkut:

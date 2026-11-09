@@ -11,6 +11,7 @@ Indeks semua nota harian dan ringkasan mingguan dalam folder Daily. Setiap nota 
 
 ## Ringkasan mingguan
 - [[Ringkasan Mingguan 2026-W44]] (25 Okt – 1 Nov 2026)
+- [[Ringkasan Mingguan 2026-W45]] (2 – 9 Nov 2026)
 
 ## Nota harian
 ### Oktober 2026

@@ -44,11 +44,13 @@ Apa yang dikira "siap"?
 - [x] Fasa D: Mod Demo, Mod Percubaan, Cloudflare Quick Tunnel + kod akses terowong (PR #28, 2026-10-28)
 - [x] Uji demo di telefon sebenar melalui terowong (D6, 2026-11-01)
 - [x] T2 queue: OCR/AI di latar, satu worker, halaman menunggu (PR #29, #30, 2026-11-01)
-- [ ] Fasa R dan Fasa H (serahan)
+- [x] Fasa H (serahan): pakej pemasangan UAT, tag `v1.0.0` (PR #41) dan Panduan Ujian untuk SV, tag `v1.0.1` (PR #42), 2026-11-02
+- [ ] Fasa R
 - [ ] Tindakan pengerasan pelayan (dibuat sendiri)
 - [x] Templat zon setiap medan + pengesan kotak ✓ untuk borang BD → dibuat secara generik sebagai T6 tanda visual (PR #31, 2026-11-01)
 - [x] Fasa TB: templat borang kosong (folder `Templat/`), isian «…» untuk AI, cadangan kategori (PR #32, 2026-11-01)
-- [ ] Fasa TB baki: TB6 borang siap untuk dimuat turun (templat asal diisi + cop + QR), TB4 beza imej, TB7 manual
+- [x] TB6 borang siap untuk dimuat turun (templat asal diisi + cop + QR) (PR #35, 2026-11-02)
+- [ ] Fasa TB baki: TB4 beza imej, TB7 manual
 - [ ] Set ujian berlabel 30–50 dokumen untuk angka pembentangan PKINK
 - [ ] Senarai semakan sebelum produksi (rujuk `PROGRESS.md` bahagian 0.3)
 - [x] Bahasa Melayu untuk mesej validasi dan halaman ralat (PR #10, 2026-10-27)
@@ -72,4 +74,4 @@ Apa yang dikira "siap"?
 ## Pautan berkaitan
 - Area: [[Latihan Industri PKINK]]
 - Topik: [[Laravel]], [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[Keselamatan Web]], [[CSS dan UI Web]], [[PowerShell dan Windows]]
-- Nota harian: [[2026-10-25]], [[2026-10-26]], [[2026-10-27]], [[2026-10-28]], [[2026-11-01]], [[2026-11-02]]
+- Nota harian: [[2026-10-25]], [[2026-10-26]], [[2026-10-27]], [[2026-10-28]], [[2026-11-01]], [[2026-11-02]], [[2026-11-03]]

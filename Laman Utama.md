@@ -28,9 +28,12 @@
 - [[CSS dan UI Web]]
 - [[Keselamatan Web]]
 - [[Android dan Telefon]]
+- [[Rajah dan ERD]]
 
 ## Nota harian
 - [[Indeks Nota Harian]]
 
 ## Rujukan vault
 - [[Prompt berguna untuk Second Brain]]
+- [[Tahap effort Claude]]
+- [[Senarai Projek - Laptop dan GitHub]]
