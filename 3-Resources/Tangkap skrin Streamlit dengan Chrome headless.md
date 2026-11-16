@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Streamlit, Chrome headless, tangkapan skrin
 dicipta: 2026-11-16
+up: "[[Sains Data dan Ramalan Siri Masa]]"
 ---
 # Tangkap skrin Streamlit dengan Chrome headless
 

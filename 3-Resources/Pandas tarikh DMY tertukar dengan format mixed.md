@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: Python, pandas, siri masa
 dicipta: 2026-11-16
+up: "[[Sains Data dan Ramalan Siri Masa]]"
 ---
 # Pandas tarikh DMY tertukar dengan format mixed
 

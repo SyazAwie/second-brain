@@ -16,6 +16,7 @@ Latihan industri di **Bahagian Digital, Perbadanan Kemajuan Iktisad Negeri Kelan
 - [[DMS PKINK - Sistem Arkib Digital]] (aktif, mula 2026-10-07)
 
 ## Tarikh penting
+- 2026-11-11: persediaan slide Lawatan Latihan Industri 1 (FSKM), lihat [[2026-11-11]]
 - 2026-12-11: tamat latihan industri
 - 
 

@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: pandas, statsmodels, siri masa
 dicipta: 2026-11-16
+up: "[[Sains Data dan Ramalan Siri Masa]]"
 ---
 # asfreq ffill mencipta baris palsu dalam siri masa
 

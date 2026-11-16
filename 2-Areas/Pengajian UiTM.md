@@ -8,6 +8,7 @@ Pengajian ijazah di Universiti Teknologi MARA (UiTM). Semester semasa: **Semeste
 
 ## Tanggungjawab berterusan
 - [[Latihan Industri PKINK]] (Semester 7, tamat 2026-12-11)
+- [[FYP - Ramalan Beban Elektrik (FMLDS 2026)]] (pembentangan FMLDS 2026 pada 2026-11-23)
 - 
 - 
 
@@ -16,7 +17,7 @@ Pengajian ijazah di Universiti Teknologi MARA (UiTM). Semester semasa: **Semeste
 - 
 
 ## Tarikh penting
-- 
+- 2026-11-23: pembentangan FMLDS 2026 ([[FYP - Ramalan Beban Elektrik (FMLDS 2026)]])
 
 ## Nota dan keputusan
 - 

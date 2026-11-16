@@ -2,6 +2,7 @@
 jenis: sumber
 topik: statistik, ARIMA, statsmodels
 dicipta: 2026-11-16
+up: "[[Sains Data dan Ramalan Siri Masa]]"
 ---
 # Ramalan ARIMA h-langkah bentuk tertutup
 

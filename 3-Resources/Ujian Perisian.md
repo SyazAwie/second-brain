@@ -14,6 +14,8 @@ Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak ros
   - [[Ujian mutasi manual]]: rosakkan kod dengan sengaja dan pastikan ada ujian yang gagal.
   - [[Uji paparan responsif guna iframe bila tetingkap tidak boleh diubah saiz]]: semak paparan telefon/tablet dalam satu tab.
   - [[Uji aliran berbilang pengguna guna konteks pelayar terasing]]: satu konteks pelayar bagi setiap peranan dalam aliran kelulusan.
+  - [[Streamlit AppTest]]: uji setiap mod papan pemuka Streamlit tanpa pelayar.
+  - [[Tangkap skrin Streamlit dengan Chrome headless]]: tunggu aplikasi siap dimuat sebelum tangkapan skrin automatik.
   - Ukur ketepatan OCR/AI dengan set dokumen yang sama sebelum & selepas setiap perubahan (lihat [[Laluan OCR hibrid Tesseract dan model penglihatan]]).
 - **Perangkap yang pernah ditemui**
   - [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]: simulasi yang tidak meniru keadaan sebenar.

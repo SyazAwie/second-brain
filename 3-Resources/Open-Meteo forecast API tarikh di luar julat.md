@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: API cuaca, Python
 dicipta: 2026-11-16
+up: "[[Sains Data dan Ramalan Siri Masa]]"
 ---
 # Open-Meteo forecast API tarikh di luar julat
 

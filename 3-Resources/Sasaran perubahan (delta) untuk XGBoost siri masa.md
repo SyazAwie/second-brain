@@ -2,6 +2,7 @@
 jenis: sumber
 topik: pembelajaran mesin, ramalan siri masa
 dicipta: 2026-11-16
+up: "[[Sains Data dan Ramalan Siri Masa]]"
 ---
 # Sasaran perubahan (delta) untuk XGBoost siri masa
 

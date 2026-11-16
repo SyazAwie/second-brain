@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Streamlit, pengujian
 dicipta: 2026-11-16
+up: "[[Sains Data dan Ramalan Siri Masa]]"
 ---
 # Streamlit AppTest
 
