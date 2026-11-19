@@ -29,6 +29,11 @@ Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak ros
 - **Ujian PDF dan pemasangan (2026-11-02)**
   - [[Ujian PDF FPDF gagal rawak kerana regex stream]]
   - [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]: uji pemasangan baharu ikut panduan secara literal.
+- **Ujian Fasa 2 dan pakej (2026-11-17 hingga 19)**
+  - [[Fail keadaan sebenar bocor ke dalam ujian Laravel]]
+  - [[Kekangan CHECK MySQL tidak dikesan ujian SQLite Laravel]]
+  - [[artisan test filter dengan paip gagal dalam PowerShell (php bat Herd)]]
+  - [[Tangkapan skrin dokumentasi automatik dengan Chrome DevTools MCP]]
 - Lihat juga: [[Laravel]], [[CSS dan UI Web]]
 
 ## Sumber asal

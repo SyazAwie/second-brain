@@ -1,6 +1,7 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-19
+up: "[[Laravel]]"
 ---
 # php artisan serve tidak meneruskan pemboleh ubah DB ke pelayan
 
@@ -23,3 +24,9 @@ $env:DB_DATABASE='db_lain'
 Set-Location <folder projek>\public
 php -S 127.0.0.1:8010 ..\vendor\laravel\framework\src\Illuminate\Foundation\resources\server.php
 ~~~
+
+## Berkaitan
+- Hab: [[Laravel]]
+- Lihat juga: [[php artisan serve tidak turunkan pembolehubah persekitaran (OPENSSL_CONF)]], [[PowerShell dan Windows]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Nota harian: [[2026-11-19]]

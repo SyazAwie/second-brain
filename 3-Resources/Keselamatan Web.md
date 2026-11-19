@@ -25,6 +25,8 @@ Amalan keselamatan yang dilaksanakan dalam projek [[DMS PKINK - Sistem Arkib Dig
 - **Antivirus dan pakej (2026-11-02)**
   - [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]]: kod keluar 2 bukan semestinya virus.
   - [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]: tiada rahsia dalam zip, checksum SHA-256.
+- **Kawalan akses (2026-11-17)**
+  - [[Laravel Policy denyAsNotFound (404 bukan 403)]]
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

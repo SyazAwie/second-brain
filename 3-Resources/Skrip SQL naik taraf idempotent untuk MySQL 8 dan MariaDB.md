@@ -2,6 +2,7 @@
 jenis: sumber
 topik: MySQL, MariaDB, naik taraf pangkalan data
 dicipta: 2026-11-19
+up: "[[Laravel]]"
 ---
 # Skrip SQL naik taraf idempotent untuk MySQL 8 dan MariaDB
 
@@ -29,4 +30,9 @@ PREPARE s FROM @sql; EXECUTE s; DEALLOCATE PREPARE s;
 ~~~
 
 ## Sumber asal
-- Panduan Naik Taraf DMS PKINK (folder `naik-taraf/`), [[Daily/2026-11-19]]
+- Panduan Naik Taraf DMS PKINK (folder `naik-taraf/`), [[2026-11-19]]
+
+## Berkaitan
+- Hab: [[Laravel]]
+- Lihat juga: [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]], [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]

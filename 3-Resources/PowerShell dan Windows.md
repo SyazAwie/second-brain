@@ -36,6 +36,14 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
 - **JSON dan XAMPP (2026-11-09)**
   - [[PowerShell 5.1 ConvertFrom-Json papar System.Object untuk tatasusunan JSON]]: guna `--jq` atau balut dalam kurungan.
   - [[XAMPP MariaDB tersangkut kerana multi-master.info rosak]]: 504 walaupun `mysqld` hidup.
+- **Skrip, terminal dan rangkaian (2026-11-16 hingga 19)**
+  - [[Internet hotspot WiFi perlahan - diagnosis dari laptop Windows]]
+  - [[artisan test filter dengan paip gagal dalam PowerShell (php bat Herd)]]
+  - [[Set-Content utf8 PowerShell 5.1 menambah BOM pada fail PHP]]
+  - [[sapi_windows_set_ctrl_handler untuk Ctrl+C dalam PHP CLI Windows]]
+  - [[Prompt tersembunyi artisan di Windows tidak boleh dipaip]]
+  - [[PowerShell 5.1 membuang argumen rentetan kosong kepada program luar]]
+  - [[php artisan serve tidak meneruskan pemboleh ubah DB ke pelayan]]
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

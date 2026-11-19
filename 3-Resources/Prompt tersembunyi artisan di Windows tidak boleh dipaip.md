@@ -1,6 +1,7 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-18
+up: "[[PowerShell dan Windows]]"
 ---
 # Prompt tersembunyi artisan di Windows tidak boleh dipaip
 
@@ -26,3 +27,8 @@ GayaUji::$jawapan = ['KataLaluan2026', 'KataLaluan2026'];
 $app->bind(Illuminate\Console\OutputStyle::class, fn ($app, $p) => new GayaUji($p['input'], $p['output']));
 $kernel->call('nama:arahan', ['--pilihan' => 'nilai']);
 ~~~
+
+## Berkaitan
+- Hab: [[PowerShell dan Windows]]
+- Lihat juga: [[Laravel]], [[PowerShell 5.1 membuang argumen rentetan kosong kepada program luar]]
+- Nota harian: [[2026-11-18]]

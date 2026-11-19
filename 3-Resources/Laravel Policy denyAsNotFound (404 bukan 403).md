@@ -18,3 +18,8 @@ Jika rekod yang wujud tetapi tidak dibenarkan memberi 403, sedangkan ID yang tia
 ## Sumber asal
 - Dokumentasi Laravel: Authorization → Policy Responses.
 - Digunakan dalam [[DMS PKINK - Sistem Arkib Digital]] (Fasa 2).
+
+## Berkaitan
+- Hab: [[Keselamatan Web]]
+- Lihat juga: [[Laravel]]
+- Nota harian: [[2026-11-17]]

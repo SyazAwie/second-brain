@@ -19,3 +19,7 @@ Aliran kelulusan disimpan sebagai data per jenis borang (versi → peringkat), b
 
 ## Sumber asal
 - Reka bentuk sendiri, Fasa 2 [[DMS PKINK - Sistem Arkib Digital]] (analisis 7 templat borang PKINK).
+
+## Berkaitan
+- Hab: [[Laravel]]
+- Nota harian: [[2026-11-17]]

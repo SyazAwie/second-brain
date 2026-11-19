@@ -24,3 +24,7 @@ fetch(url, { headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttp
 ~~~
 
 Berkait: [[DMS PKINK - Sistem Arkib Digital]]
+
+## Berkaitan
+- Hab: [[Laravel]]
+- Nota harian: [[2026-11-17]]

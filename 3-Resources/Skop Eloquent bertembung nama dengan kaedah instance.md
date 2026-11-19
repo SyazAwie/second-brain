@@ -25,3 +25,7 @@ Ujian yang hanya memanggil kaedah instance (melalui policy) lulus, jadi masalah 
 Dokumen::bolehDilihatOleh($user)->count();   // skop
 $dokumen->dapatDilihatOleh($user);            // kaedah instance
 ~~~
+
+## Berkaitan
+- Hab: [[Laravel]]
+- Nota harian: [[2026-11-17]]

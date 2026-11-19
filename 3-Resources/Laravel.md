@@ -55,6 +55,18 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
   - [[Chrome headless print-to-pdf untuk dokumen bercetak]]
   - [[DBML dan dbdiagram.io untuk ERD]], [[Jana fail draw.io ERD daripada skema MySQL]], [[Graphviz dalam pelayar dengan viz.js untuk ERD]] (hab: [[Rajah dan ERD]])
   - [[Blade ParseError php sebaris bercampur blok php]], [[Blade ParseError tag komponen dalam komen CSS]]
+- **Fasa 2, keluaran v1.1.0 dan pangkalan data (2026-11-17 hingga 19)**
+  - [[Aliran kelulusan boleh dikonfigurasi berversi]]
+  - [[Skop Eloquent bertembung nama dengan kaedah instance]]
+  - [[Polling fetch tanpa X-Requested-With merosakkan url previous Laravel]]
+  - [[Laravel Policy denyAsNotFound (404 bukan 403)]]
+  - [[Fail keadaan sebenar bocor ke dalam ujian Laravel]]
+  - [[Kekangan CHECK MySQL tidak dikesan ujian SQLite Laravel]]
+  - [[FPDF Cell tidak memotong teks yang melimpah]]
+  - [[php artisan serve tidak meneruskan pemboleh ubah DB ke pelayan]]
+  - [[Prompt tersembunyi artisan di Windows tidak boleh dipaip]]
+  - [[Semakan lebar blok kod PDF dengan Chrome dump-dom]]
+  - [[Skrip SQL naik taraf idempotent untuk MySQL 8 dan MariaDB]]
 - Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]]
 
 ## Sumber asal

@@ -2,6 +2,7 @@
 jenis: sumber
 topik: dokumentasi, ujian pelayar, Chrome DevTools MCP
 dicipta: 2026-11-18
+up: "[[Ujian Perisian]]"
 ---
 # Tangkapan skrin dokumentasi automatik dengan Chrome DevTools MCP
 
@@ -20,3 +21,9 @@ Gambar manual pengguna boleh ditangkap semula secara automatik daripada pemasang
 
 ## Sumber asal
 - Kerja Fasa H pakej DMS PKINK v1.1.0 (2026-11-18); lihat [[FPDF Cell tidak memotong teks yang melimpah]].
+
+## Berkaitan
+- Hab: [[Ujian Perisian]]
+- Lihat juga: [[Uji aliran berbilang pengguna guna konteks pelayar terasing]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Nota harian: [[2026-11-18]]

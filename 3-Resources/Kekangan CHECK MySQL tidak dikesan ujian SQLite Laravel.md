@@ -1,6 +1,7 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-18
+up: "[[Ujian Perisian]]"
 ---
 # Kekangan CHECK MySQL tidak dikesan ujian SQLite Laravel
 
@@ -33,3 +34,9 @@ SELECT CHECK_CLAUSE FROM information_schema.CHECK_CONSTRAINTS WHERE CONSTRAINT_N
 ALTER TABLE t DROP CONSTRAINT IF EXISTS chk_x;
 ALTER TABLE t ADD CONSTRAINT chk_x CHECK (lajur IN ('A','B','C','D'));
 ~~~
+
+## Berkaitan
+- Hab: [[Ujian Perisian]]
+- Lihat juga: [[Laravel]], [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Nota harian: [[2026-11-18]]

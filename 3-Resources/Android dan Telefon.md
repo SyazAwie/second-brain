@@ -15,6 +15,8 @@ Nota tentang membaiki dan mengurus telefon Android dari komputer riba. Kebanyaka
   - [[Salin folder besar Android guna tar melalui adb]]: sandaran dan pemulihan folder besar dengan `adb exec-out`/`exec-in` + tar.
 - **Penyelesaian masalah (2026-11-03)**
   - [[WhatsApp Android auto tutup - database corrupt]]: WhatsApp ranap kerana pangkalan data chat rosak; pulih daripada sandaran lama yang bersih.
+- **Hotspot telefon (2026-11-16)**
+  - [[Internet hotspot WiFi perlahan - diagnosis dari laptop Windows]]
 - Lihat juga: [[PowerShell dan Windows]]
 
 ## Sumber asal

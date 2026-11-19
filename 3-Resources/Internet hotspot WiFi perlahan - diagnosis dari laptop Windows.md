@@ -1,6 +1,7 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-16
+up: "[[PowerShell dan Windows]]"
 ---
 # Internet hotspot WiFi perlahan - diagnosis dari laptop Windows
 
@@ -42,3 +43,8 @@ curl.exe -s -o NUL --max-time 30 -w "%{speed_download} bait/s`n" "https://speed.
 # Muat turun latar belakang Windows/Office
 Get-DeliveryOptimizationStatus
 ~~~
+
+## Berkaitan
+- Hab: [[PowerShell dan Windows]]
+- Lihat juga: [[Android dan Telefon]]
+- Nota harian: [[2026-11-16]]

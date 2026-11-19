@@ -23,3 +23,7 @@ $b = [IO.File]::ReadAllBytes($p); if ($b[0] -eq 0xEF) { [IO.File]::WriteAllBytes
 ~~~
 
 Berkait: [[PowerShell 5.1 merosakkan aksara UTF-8 (mojibake)]]
+
+## Berkaitan
+- Hab: [[PowerShell dan Windows]]
+- Nota harian: [[2026-11-17]]

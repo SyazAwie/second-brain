@@ -1,6 +1,7 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-18
+up: "[[Laravel]]"
 ---
 # FPDF Cell tidak memotong teks yang melimpah
 
@@ -30,3 +31,9 @@ public static function muatkanTeks(\FPDF $pdf, string $teks, float $lebar): stri
 }
 // pdftoppm -png -r 220 -f 1 -l 1 -x 1100 -y 0 -W 700 -H 280 borang.pdf cop   (zum kawasan cop)
 ~~~
+
+## Berkaitan
+- Hab: [[Laravel]]
+- Lihat juga: [[Tera Air PDF Laravel dengan GD dan FPDF (Windows)]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Nota harian: [[2026-11-18]]

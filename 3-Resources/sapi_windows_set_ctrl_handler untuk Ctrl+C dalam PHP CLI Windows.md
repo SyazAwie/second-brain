@@ -17,3 +17,7 @@ Di Windows, `pcntl_signal` tidak wujud, jadi skrip PHP CLI (contohnya arahan art
 ## Sumber asal
 - Manual PHP: `sapi_windows_set_ctrl_handler`.
 - Digunakan dalam `demo:terowong --sebenar` ([[DMS PKINK - Sistem Arkib Digital]]).
+
+## Berkaitan
+- Hab: [[PowerShell dan Windows]]
+- Nota harian: [[2026-11-17]]

@@ -2,6 +2,7 @@
 jenis: sumber
 topik: PDF dokumentasi, Chrome headless
 dicipta: 2026-11-19
+up: "[[Laravel]]"
 ---
 # Semakan lebar blok kod PDF dengan Chrome dump-dom
 
@@ -17,4 +18,9 @@ Arahan dalam PDF panduan disalin-tampal oleh pentadbir, jadi kotak kod tidak bol
 - Pengesahan bebas: `pdftotext -layout`, dan setiap baris kod dalam sumber Markdown mesti muncul utuh pada satu baris teks PDF.
 
 ## Sumber asal
-- Skrip `skrip/dev/jana_pdf_dokumen.php` projek DMS PKINK, [[Daily/2026-11-19]]
+- Skrip `skrip/dev/jana_pdf_dokumen.php` projek DMS PKINK, [[2026-11-19]]
+
+## Berkaitan
+- Hab: [[Laravel]]
+- Lihat juga: [[Chrome headless print-to-pdf untuk dokumen bercetak]], [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]

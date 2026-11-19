@@ -26,3 +26,8 @@ config(['demo.cloudflared_bin' => 'tiada-cloudflared-ujian.exe']);
 ~~~
 
 Berkait: [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]]
+
+## Berkaitan
+- Hab: [[Ujian Perisian]]
+- Lihat juga: [[Laravel]]
+- Nota harian: [[2026-11-17]]

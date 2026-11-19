@@ -1,6 +1,7 @@
 ---
 jenis: penyelesaian
 dicipta: 2026-11-19
+up: "[[PowerShell dan Windows]]"
 ---
 # PowerShell 5.1 membuang argumen rentetan kosong kepada program luar
 
@@ -23,4 +24,7 @@ $jawapan = array_map(fn ($j) => $j === '__KOSONG__' ? '' : $j, array_slice($argv
 php jalan_artisan.php C:\dms sandaran:pulih __KOSONG__ PULIHKAN
 ~~~
 
-Berkait: [[Prompt tersembunyi artisan di Windows tidak boleh dipaip]], [[PowerShell dan Windows]], [[Daily/2026-11-19]]
+Berkait: [[Prompt tersembunyi artisan di Windows tidak boleh dipaip]], [[PowerShell dan Windows]], [[2026-11-19]]
+
+## Berkaitan
+- Hab: [[PowerShell dan Windows]]

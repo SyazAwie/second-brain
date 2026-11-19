@@ -25,3 +25,8 @@ Dalam Git Bash pula, `php: command not found`.
 ~~~text
 php artisan test tests/Feature/ModDemoTest.php tests/Feature/AksesAwamTest.php
 ~~~
+
+## Berkaitan
+- Hab: [[PowerShell dan Windows]]
+- Lihat juga: [[Ujian Perisian]]
+- Nota harian: [[2026-11-17]]
