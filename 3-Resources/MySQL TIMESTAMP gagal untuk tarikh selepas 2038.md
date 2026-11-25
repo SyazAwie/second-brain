@@ -32,3 +32,4 @@ Lajur jenis **TIMESTAMP** di MySQL/MariaDB disimpan sebagai saat sejak 1970 (32-
 - Nota harian: [[2026-10-28]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
 - Berkait: [[Mod demo Laravel dengan fail penanda dan pangkalan data salinan]], [[Ujian cuba semula Laravel tidak kesan fail yatim kerana hashName dicache]]
+- Hab: [[Pangkalan Data MySQL dan MariaDB]]

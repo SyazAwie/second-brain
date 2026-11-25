@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Docker, MariaDB, MySQL, ujian pangkalan data
 dicipta: 2026-11-23
+up: "[[Pangkalan Data MySQL dan MariaDB]]"
 ---
 # Uji import SQL pada versi MariaDB tepat dengan Docker
 
@@ -21,3 +22,6 @@ Pelayan pangkalan data pembangunan (contohnya XAMPP) jarang sama versinya dengan
 - Hotfix pakej DMS PKINK v1.1.0, [[2026-11-23]]
 - Berkaitan: [[MariaDB 10.5+ tolak CHECK pada lajur kunci asing CASCADE (ralat 1901)]], [[Kekangan CHECK MySQL tidak dikesan ujian SQLite Laravel]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
+
+## Berkaitan
+- Hab: [[Pangkalan Data MySQL dan MariaDB]]; lihat juga [[Ujian Perisian]]

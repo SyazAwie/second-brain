@@ -1,5 +1,6 @@
 ---
 jenis: penyelesaian
+topik: rangkaian, WiFi, Windows
 dicipta: 2026-11-16
 up: "[[PowerShell dan Windows]]"
 ---

@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Laravel, Cloudflare, rangkaian
 dicipta: 2026-11-19
+up: "[[Laravel]]"
 ---
 # Laravel TrustProxies dan IP pelanggan sebenar di belakang Cloudflare
 
@@ -22,6 +23,7 @@ Laravel hanya mempercayai header proksi (`X-Forwarded-For`, `X-Forwarded-Proto`,
 - Dokumentasi Cloudflare: "Restoring original visitor IPs"
 
 ## Berkaitan
-- Hab: [[Laravel]]
+- Hab: [[Laravel]]; lihat juga [[Keselamatan Web]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
 - Lihat juga: [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]], [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]]
 - Nota harian: [[2026-11-19]]

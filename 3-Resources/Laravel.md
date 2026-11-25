@@ -67,7 +67,11 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
   - [[Prompt tersembunyi artisan di Windows tidak boleh dipaip]]
   - [[Semakan lebar blok kod PDF dengan Chrome dump-dom]]
   - [[Skrip SQL naik taraf idempotent untuk MySQL 8 dan MariaDB]]
-- Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]]
+- **Hotfix v1.1.0 dan pelayan (2026-11-19 hingga 25)**
+  - [[Laravel TrustProxies dan IP pelanggan sebenar di belakang Cloudflare]]
+  - [[MariaDB 10.5+ tolak CHECK pada lajur kunci asing CASCADE (ralat 1901)]] (hab: [[Pangkalan Data MySQL dan MariaDB]])
+  - [[ClamAV clamdscan Access denied untuk fail upload PHP (--fdpass)]] (hab: [[Keselamatan Web]])
+- Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]], [[Pangkalan Data MySQL dan MariaDB]]
 
 ## Sumber asal
 - https://laravel.com/docs

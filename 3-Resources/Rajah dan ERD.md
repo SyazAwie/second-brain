@@ -20,7 +20,7 @@ Nota ini ialah indeks kepada teknik menghasilkan rajah dokumentasi sistem: ERD d
   - [[Chrome headless print-to-pdf untuk dokumen bercetak]]
   - Lihat juga: [[Tangkap skrin Streamlit dengan Chrome headless]] (tangkapan skrin PNG melalui DevTools Protocol)
 - Projek yang menggunakan teknik ini: [[DMS PKINK - Sistem Arkib Digital]] (PDF ERD 27 jadual dan Carta Alir Sistem, [[2026-11-02]])
-- Lihat juga: [[Laravel]], [[CSS dan UI Web]]
+- Lihat juga: [[Laravel]], [[CSS dan UI Web]], [[Pangkalan Data MySQL dan MariaDB]]
 
 ## Sumber asal
 - https://dbml.dbdiagram.io/docs

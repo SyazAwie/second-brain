@@ -35,3 +35,7 @@ C:\xampp\mysql\bin\mysql.exe -uroot --connect-timeout=3 -e "SELECT 1"
 Berlaku pada: [[2026-11-09]]
 
 Petunjuk: 504 + `mysqld` hidup tetapi `mysql -e "SELECT 1"` tersangkut → semak hujung `mysql_error.log` untuk perkataan "Master"/"Slave".
+
+## Berkaitan
+- Hab: [[Pangkalan Data MySQL dan MariaDB]]
+- Lihat juga: [[XAMPP MariaDB gagal start kerana jadual sistem mysql.db rosak]]

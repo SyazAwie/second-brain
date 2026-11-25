@@ -13,6 +13,7 @@ Indeks semua nota harian dan ringkasan mingguan dalam folder Daily. Setiap nota 
 - [[Ringkasan Mingguan 2026-W44]] (25 Okt – 1 Nov 2026)
 - [[Ringkasan Mingguan 2026-W45]] (2 – 9 Nov 2026)
 - [[Ringkasan Mingguan 2026-W46]] (10 – 16 Nov 2026)
+- [[Ringkasan Mingguan 2026-W47]] (17 – 22 Nov 2026)
 
 ## Nota harian
 ### Oktober 2026
@@ -28,6 +29,12 @@ Indeks semua nota harian dan ringkasan mingguan dalam folder Daily. Setiap nota 
 - [[2026-11-09]]
 - [[2026-11-11]]
 - [[2026-11-16]]
+- [[2026-11-17]]
+- [[2026-11-18]]
+- [[2026-11-19]]
+- [[2026-11-23]]
+- [[2026-11-24]]
+- [[2026-11-25]]
 
 ## Sumber asal
 - Templat: `Templates/Nota Harian.md`

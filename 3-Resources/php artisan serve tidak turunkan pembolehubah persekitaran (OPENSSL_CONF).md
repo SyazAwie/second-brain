@@ -32,3 +32,4 @@ if ($this->app->runningInConsole()) {
 ## Pautan berkaitan
 - Nota harian: [[2026-10-27]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Lihat juga: [[php artisan serve tidak meneruskan pemboleh ubah DB ke pelayan]]

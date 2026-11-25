@@ -15,7 +15,9 @@
 
 ## Projek aktif
 - [[DMS PKINK - Sistem Arkib Digital]] (sasaran siap 2026-12-11)
-- [[FYP - Ramalan Beban Elektrik (FMLDS 2026)]] (pembentangan 2026-11-23)
+
+## Projek selesai
+- [[FYP - Ramalan Beban Elektrik (FMLDS 2026)]] (dibentangkan 2026-11-23, kini dalam 4-Archives)
 
 ## Areas
 - [[Latihan Industri PKINK]]
@@ -31,6 +33,8 @@
 - [[Android dan Telefon]]
 - [[Rajah dan ERD]]
 - [[Sains Data dan Ramalan Siri Masa]]
+- [[Pangkalan Data MySQL dan MariaDB]]
+- [[Video Tutorial dan Rakaman Pelayar]]
 
 ## Nota harian
 - [[Indeks Nota Harian]]

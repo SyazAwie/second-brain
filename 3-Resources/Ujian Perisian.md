@@ -34,7 +34,12 @@ Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak ros
   - [[Kekangan CHECK MySQL tidak dikesan ujian SQLite Laravel]]
   - [[artisan test filter dengan paip gagal dalam PowerShell (php bat Herd)]]
   - [[Tangkapan skrin dokumentasi automatik dengan Chrome DevTools MCP]]
-- Lihat juga: [[Laravel]], [[CSS dan UI Web]]
+- **Ujian pada persekitaran sebenar (2026-11-23 hingga 25)**
+  - [[Uji import SQL pada versi MariaDB tepat dengan Docker]]: uji pada versi TEPAT pelayan sasaran.
+  - [[Import phpMyAdmin melalui curl gagal senyap di Git Bash]]: automasi import melalui phpMyAdmin sebenar.
+  - [[Ujian antivirus dengan fail EICAR]]: uji fail dijangkiti, fail bersih dan pengimbas mati.
+  - [[Rakam video tutorial pelayar dengan Playwright dan CDP screencast]]: raptai automatik menemui data rekaan yang salah.
+- Lihat juga: [[Laravel]], [[CSS dan UI Web]], [[Pangkalan Data MySQL dan MariaDB]], [[Video Tutorial dan Rakaman Pelayar]]
 
 ## Sumber asal
 - https://docs.phpunit.de

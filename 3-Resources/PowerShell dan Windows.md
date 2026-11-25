@@ -44,7 +44,9 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[Prompt tersembunyi artisan di Windows tidak boleh dipaip]]
   - [[PowerShell 5.1 membuang argumen rentetan kosong kepada program luar]]
   - [[php artisan serve tidak meneruskan pemboleh ubah DB ke pelayan]]
-- Lihat juga: [[Laravel]]
+- **XAMPP (2026-11-23)**
+  - [[XAMPP MariaDB gagal start kerana jadual sistem mysql.db rosak]]: log berhenti tanpa ERROR, jalankan `mysqld --console`.
+- Lihat juga: [[Laravel]], [[Pangkalan Data MySQL dan MariaDB]]
 
 ## Sumber asal
 - https://learn.microsoft.com/powershell

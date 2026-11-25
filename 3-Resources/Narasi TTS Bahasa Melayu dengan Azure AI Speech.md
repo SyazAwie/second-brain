@@ -2,6 +2,7 @@
 jenis: sumber
 topik: teks-ke-suara, Azure, Bahasa Melayu, video tutorial
 dicipta: 2026-11-24
+up: "[[Video Tutorial dan Rakaman Pelayar]]"
 ---
 # Narasi TTS Bahasa Melayu dengan Azure AI Speech
 
@@ -22,3 +23,6 @@ Azure AI Speech menyediakan dua suara neural Bahasa Melayu (Malaysia): `ms-MY-Ya
 - Video tutorial DMS PKINK, [[2026-11-24]]
 - Berkaitan: [[Rakam video tutorial pelayar dengan Playwright dan CDP screencast]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
+
+## Berkaitan
+- Hab: [[Video Tutorial dan Rakaman Pelayar]]

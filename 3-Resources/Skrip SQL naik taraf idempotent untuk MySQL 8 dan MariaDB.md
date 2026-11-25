@@ -33,6 +33,6 @@ PREPARE s FROM @sql; EXECUTE s; DEALLOCATE PREPARE s;
 - Panduan Naik Taraf DMS PKINK (folder `naik-taraf/`), [[2026-11-19]]
 
 ## Berkaitan
-- Hab: [[Laravel]]
+- Hab: [[Laravel]], [[Pangkalan Data MySQL dan MariaDB]]
 - Lihat juga: [[MySQL TIMESTAMP gagal untuk tarikh selepas 2038]], [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]

@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: ClamAV, antivirus, Linux, Apache, PHP
 dicipta: 2026-11-25
+up: "[[Keselamatan Web]]"
 ---
 # ClamAV clamdscan Access denied untuk fail upload PHP (--fdpass)
 
@@ -40,3 +42,8 @@ sudo -u www-data /usr/local/bin/clamdscan-dms --no-summary /tmp/bersih.txt  # OK
 Diuji dalam Docker `ubuntu:24.04` (apt clamav clamav-daemon; tiada systemd, jadi `mkdir /run/clamav && chown clamav:clamav /run/clamav` lalu `clamd`).
 
 Berkait: [[Pemeriksaan fail muat naik (antivirus, bom fail, CSP sandbox)]], [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]]
+
+## Berkaitan
+- Hab: [[Keselamatan Web]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Nota harian: [[2026-11-25]]

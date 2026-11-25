@@ -27,6 +27,12 @@ Amalan keselamatan yang dilaksanakan dalam projek [[DMS PKINK - Sistem Arkib Dig
   - [[Pakej pemasangan Laravel yang bersih untuk pelanggan]]: tiada rahsia dalam zip, checksum SHA-256.
 - **Kawalan akses (2026-11-17)**
   - [[Laravel Policy denyAsNotFound (404 bukan 403)]]
+- **Proksi dan IP pelanggan (2026-11-19)**
+  - [[Laravel TrustProxies dan IP pelanggan sebenar di belakang Cloudflare]]: jangan `trustProxies(at: '*')` pada pelayan yang boleh dicapai terus.
+- **Pelayan Linux: antivirus dan SSL (2026-11-25)**
+  - [[ClamAV clamdscan Access denied untuk fail upload PHP (--fdpass)]]: clamd tidak boleh baca fail sementara upload PHP.
+  - [[Ujian antivirus dengan fail EICAR]]: buktikan pengimbas benar-benar mengesan, bukan sekadar "tiada ralat".
+  - [[Semak SSL certificate setiap vhost Apache dengan openssl s_client]]: certificate sebenar bagi setiap domain (SNI).
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

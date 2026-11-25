@@ -2,6 +2,7 @@
 jenis: sumber
 topik: antivirus, keselamatan
 dicipta: 2026-11-25
+up: "[[Keselamatan Web]]"
 ---
 # Ujian antivirus dengan fail EICAR
 
@@ -17,3 +18,7 @@ EICAR ialah fail ujian standard antarabangsa: 68 aksara teks yang tidak berbahay
 
 ## Sumber asal
 - eicar.org (Anti-Malware Testfile); dokumentasi ClamAV (clamdscan)
+
+## Berkaitan
+- Hab: [[Keselamatan Web]]; lihat juga [[Ujian Perisian]]
+- Nota harian: [[2026-11-25]]

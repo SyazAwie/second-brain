@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: MariaDB, MySQL, kunci asing, kekangan CHECK
 dicipta: 2026-11-24
+up: "[[Pangkalan Data MySQL dan MariaDB]]"
 ---
 # MariaDB 10.5+ tolak CHECK pada lajur kunci asing CASCADE (ralat 1901)
 
@@ -45,3 +47,4 @@ Perangkap ujian: semasa `MARIADB_AUTO_UPGRADE`, entrypoint menjalankan pelayan s
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
 - Teknik ujian: [[Uji import SQL pada versi MariaDB tepat dengan Docker]]
 - Nota harian: [[2026-11-23]]
+- Hab: [[Pangkalan Data MySQL dan MariaDB]]; lihat juga [[Laravel]]

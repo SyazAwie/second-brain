@@ -1,5 +1,6 @@
 ---
 jenis: penyelesaian
+topik: Laravel, artisan, Windows, PowerShell
 dicipta: 2026-11-18
 up: "[[PowerShell dan Windows]]"
 ---

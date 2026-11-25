@@ -2,6 +2,7 @@
 jenis: sumber
 topik: MySQL, MariaDB, skrip SQL, phpMyAdmin
 dicipta: 2026-11-24
+up: "[[Pangkalan Data MySQL dan MariaDB]]"
 ---
 # Ralat tersuai dalam fail SQL tanpa prosedur melalui sql_mode
 
@@ -21,3 +22,6 @@ Fail SQL biasa (contohnya dump yang diimport melalui phpMyAdmin) tidak boleh men
 - Fail pemasangan pangkalan data DMS PKINK (Pembetulan v1.1.0), [[2026-11-24]]
 - Berkaitan: [[MariaDB 10.5+ tolak CHECK pada lajur kunci asing CASCADE (ralat 1901)]], [[Skrip SQL naik taraf idempotent untuk MySQL 8 dan MariaDB]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
+
+## Berkaitan
+- Hab: [[Pangkalan Data MySQL dan MariaDB]]

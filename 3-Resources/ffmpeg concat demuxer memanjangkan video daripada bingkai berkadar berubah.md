@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: ffmpeg, video tutorial, CDP screencast
 dicipta: 2026-11-24
+up: "[[Video Tutorial dan Rakaman Pelayar]]"
 ---
 # ffmpeg concat demuxer memanjangkan video daripada bingkai berkadar berubah
 
@@ -27,3 +29,4 @@ ffprobe -v error -show_entries stream=codec_type,duration -of csv=p=0 akhir.mp4
 - Teknik: [[Rakam video tutorial pelayar dengan Playwright dan CDP screencast]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
 - Nota harian: [[2026-11-24]]
+- Hab: [[Video Tutorial dan Rakaman Pelayar]]

@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: 
 dicipta: {{date}}
+up: 
 ---
 # {{title}}
 

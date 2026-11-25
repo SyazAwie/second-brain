@@ -1,6 +1,8 @@
 ---
 jenis: penyelesaian
+topik: phpMyAdmin, curl, Git Bash, Docker
 dicipta: 2026-11-24
+up: "[[Pangkalan Data MySQL dan MariaDB]]"
 ---
 # Import phpMyAdmin melalui curl gagal senyap di Git Bash
 
@@ -37,3 +39,4 @@ curl -s -c kuki -b kuki --form-string token=$T --form-string db=<db> \
 - Lihat juga: [[Uji import SQL pada versi MariaDB tepat dengan Docker]], [[Ralat tersuai dalam fail SQL tanpa prosedur melalui sql_mode]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
 - Nota harian: [[2026-11-24]]
+- Hab: [[Pangkalan Data MySQL dan MariaDB]]; lihat juga [[Ujian Perisian]]

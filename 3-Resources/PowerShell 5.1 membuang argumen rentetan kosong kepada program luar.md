@@ -1,5 +1,6 @@
 ---
 jenis: penyelesaian
+topik: PowerShell, Windows
 dicipta: 2026-11-19
 up: "[[PowerShell dan Windows]]"
 ---

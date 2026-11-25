@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Apache, SSL, Linux
 dicipta: 2026-11-25
+up: "[[Keselamatan Web]]"
 ---
 # Semak SSL certificate setiap vhost Apache dengan openssl s_client
 
@@ -25,3 +26,8 @@ Bila satu server Apache melayan beberapa domain (vhost) pada port 443, Apache me
 
 ## Sumber asal
 - Dokumentasi Apache (mod_ssl, SNI), certbot, man openssl-s_client; diuji dalam Docker `ubuntu:24.04` dengan Apache 2.4.58.
+
+## Berkaitan
+- Hab: [[Keselamatan Web]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]
+- Nota harian: [[2026-11-25]]

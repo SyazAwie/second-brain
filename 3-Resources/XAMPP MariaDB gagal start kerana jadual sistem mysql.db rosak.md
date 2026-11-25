@@ -2,6 +2,7 @@
 jenis: penyelesaian
 topik: XAMPP, MariaDB, MySQL, Windows
 dicipta: 2026-11-23
+up: "[[Pangkalan Data MySQL dan MariaDB]]"
 ---
 # XAMPP MariaDB gagal start kerana jadual sistem mysql.db rosak
 
@@ -48,3 +49,7 @@ Get-ChildItem $d -File | ? { $_.Name -match '^(multi-master\.info|master.*\.info
 Petunjuk: log berhenti pada "Server socket created" tanpa ERROR → jalankan `mysqld --console`, kerana log fail tidak merekodkan ralat jadual kebenaran.
 
 Berlaku pada: [[2026-11-23]]
+
+## Berkaitan
+- Hab: [[Pangkalan Data MySQL dan MariaDB]]; lihat juga [[PowerShell dan Windows]]
+- Projek: [[DMS PKINK - Sistem Arkib Digital]]

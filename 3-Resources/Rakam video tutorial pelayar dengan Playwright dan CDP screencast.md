@@ -2,6 +2,7 @@
 jenis: sumber
 topik: Playwright, Chrome DevTools Protocol, ffmpeg, video tutorial
 dicipta: 2026-11-24
+up: "[[Video Tutorial dan Rakaman Pelayar]]"
 ---
 # Rakam video tutorial pelayar dengan Playwright dan CDP screencast
 
@@ -21,3 +22,6 @@ Playwright (`playwright-core`, memandu Chrome yang sudah dipasang) menjalankan l
 - Video tutorial DMS PKINK, perintis 04, [[2026-11-24]]
 - Berkaitan: [[Narasi TTS Bahasa Melayu dengan Azure AI Speech]], [[ffmpeg concat demuxer memanjangkan video daripada bingkai berkadar berubah]], [[Uji import SQL pada versi MariaDB tepat dengan Docker]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
+
+## Berkaitan
+- Hab: [[Video Tutorial dan Rakaman Pelayar]]; lihat juga [[Ujian Perisian]]
