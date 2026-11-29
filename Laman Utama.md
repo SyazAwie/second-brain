@@ -18,6 +18,7 @@
 
 ## Projek selesai
 - [[FYP - Ramalan Beban Elektrik (FMLDS 2026)]] (dibentangkan 2026-11-23, kini dalam 4-Archives)
+- [[Video Pembentangan ABP 2027 - PPD Pontian]] (siap 2026-11-25, kini dalam 4-Archives)
 
 ## Areas
 - [[Latihan Industri PKINK]]

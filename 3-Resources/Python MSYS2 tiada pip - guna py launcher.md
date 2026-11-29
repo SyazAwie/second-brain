@@ -2,7 +2,7 @@
 jenis: penyelesaian
 topik: Python, pip, Windows, MSYS2, npm
 dicipta: 2026-11-25
-up: 
+up: "[[PowerShell dan Windows]]"
 ---
 # Python MSYS2 tiada pip - guna py launcher
 

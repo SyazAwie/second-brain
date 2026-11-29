@@ -2,7 +2,7 @@
 jenis: sumber
 topik: Windows, diskpart, pendrive, exFAT, padam data
 dicipta: 2026-11-29
-up: "[[2026-11-29]]"
+up: "[[PowerShell dan Windows]]"
 ---
 # Padam selamat dan format pendrive dengan diskpart clean all
 

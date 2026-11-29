@@ -2,7 +2,7 @@
 jenis: penyelesaian
 topik: Windows, USB, pendrive, Event Viewer
 dicipta: 2026-11-29
-up: "[[2026-11-29]]"
+up: "[[PowerShell dan Windows]]"
 ---
 # Pendrive USB hilang dengan Disk Event 51
 
