@@ -46,6 +46,13 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[php artisan serve tidak meneruskan pemboleh ubah DB ke pelayan]]
 - **XAMPP (2026-11-23)**
   - [[XAMPP MariaDB gagal start kerana jadual sistem mysql.db rosak]]: log berhenti tanpa ERROR, jalankan `mysqld --console`.
+- **Pendrive, PATH dan Java (2026-11-29)**
+  - [[Pendrive USB hilang dengan Disk Event 51]]
+  - [[Padam selamat dan format pendrive dengan diskpart clean all]]
+  - [[Ubah PATH Windows dengan selamat melalui registry]]: System PATH menang atas User PATH; jangan guna `setx`.
+  - [[Python MSYS2 tiada pip - guna py launcher]]: `python`/`python3`/`pip` kini Python 3.10.
+  - [[Java 8 kekal default walaupun JDK 23 dipasang]]: JAVA_HOME bertanda petik; uninstall Java 8 dengan msiexec.
+  - [[Spesifikasi laptop Lenovo LOQ 15IAX9]]
 - Lihat juga: [[Laravel]], [[Pangkalan Data MySQL dan MariaDB]]
 
 ## Sumber asal

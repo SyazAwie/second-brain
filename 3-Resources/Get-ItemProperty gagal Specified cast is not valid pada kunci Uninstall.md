@@ -40,3 +40,4 @@ Lihat juga: [[App masih dalam senarai Installed apps walaupun fail sudah dipadam
 ## Pautan berkaitan
 - Nota harian: [[2026-10-26]]
 - Berkait: [[Audit dan pembersihan ruang cakera Windows]]
+- Ditemui lagi (2026-11-29) pada kunci Uninstall NetBeans 23. Gunakan `[Microsoft.Win32.Registry]::LocalMachine.OpenSubKey(...).GetValue('DisplayName')` dan `DeleteSubKeyTree`. Lihat [[Java 8 kekal default walaupun JDK 23 dipasang]].
