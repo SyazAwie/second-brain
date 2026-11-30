@@ -15,6 +15,8 @@ Laptop utama ialah Lenovo LOQ 15IAX9 (laptop gaming 15.6") dengan i5-12450HX, RA
 - **GPU:** RTX 3050 Laptop 6 GB VRAM + Intel UHD. Model AI tempatan perlu kecil atau dikuantisasi. Lihat [[Ollama lambat kerana model separuh di CPU - num_gpu 99]].
 - **Skrin:** 15.6" 1920x1080, 144 Hz
 - **Storan:** SSD NVMe Micron 512 GB, kira-kira 140 GB kosong. Lihat [[Audit dan pembersihan ruang cakera Windows]].
+- **Upgrade storan (PSREF Lenovo, 22 Apr 2026):** dua slot M.2 2280 PCIe 4.0 x4; satu dipakai SSD asal (saiz 2242), satu kosong. Boleh tambah SSD kedua tanpa cabut yang lama. Lenovo hanya menguji sehingga 1 TB setiap pemacu (had ujian, bukan had perkakasan). Pilih SSD M.2 2280 NVMe single-sided. Belum disahkan sama ada slot kedua sudah ada skru/standoff; semak bila buka penutup. Cabut sambungan bateri sebelum buka.
+- **Percanggahan RAM:** PSREF menyatakan "Up to 32GB DDR5-4800", dua slot SODIMM, dengan nota bahawa nilai maksimum itu sekadar ujian kesediaan teknikal. Angka 64 GB di atas belum disahkan dengan sumber rasmi.
 - **Bateri:** 60 Wh, kesihatan 91%, 108 kitaran (29 Nov 2026)
 - **Firmware:** UEFI, Secure Boot, TPM 2.0. Hyper-V/VBS aktif untuk Docker/WSL2. BitLocker dimatikan.
 - **Alat utama (selepas PATH dibaiki pada 29 Nov 2026):** Python 3.10 (`python`/`python3`/`pip`), JDK 23 (satu-satunya Java), Node 26, PHP 8.3 + Herd + XAMPP, Docker Desktop, VirtualBox, MSYS2 gcc, FFmpeg, Tesseract, Ollama
