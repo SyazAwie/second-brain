@@ -19,6 +19,14 @@ Kesesakan berlaku di antara hotspot dan internet, bukan di antara laptop dan hot
 
 Petua: kalau isyarat WiFi kuat tapi ping ke internet tinggi, masalahnya ada pada hotspot atau ISP, bukan pada laptop.
 
+Petua tambahan (2026-11-30): ping juga **gateway** (router). Kalau ping ke gateway pun melonjak (contohnya 1000–2000 ms) walaupun isyarat kuat dan trafik laptop hampir sifar, kesesakan ada pada router atau rangkaian WiFi itu sendiri (ramai pengguna atau router terlebih beban), bukan pada laptop atau ISP sahaja. Kes ini berlaku pada WiFi kongsi 5 GHz: gateway 4 ms → 2119 ms, 1.1.1.1 purata 1381 ms dengan 30% packet loss, muat turun 0.08 Mbps.
+
+~~~text
+$gw = (Get-NetRoute -DestinationPrefix '0.0.0.0/0' | Sort-Object RouteMetric | Select-Object -First 1).NextHop; ping -n 10 $gw
+~~~
+
+Nota: status `Caching` dalam `Get-DeliveryOptimizationStatus` bermaksud fail dah siap dimuat turun dan disimpan, bukan sedang dimuat turun.
+
 ## Penyelesaian
 1. Tukar hotspot ke **5 GHz** dan Wi-Fi 6 (802.11ax). Menukar tetapan ini juga menghidupkan semula hotspot.
 2. Selepas itu: kadar pautan naik dari 144 ke 1201 Mbps, ping turun ke purata ~94 ms, dan DNS jadi ~100–360 ms.
