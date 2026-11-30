@@ -37,6 +37,7 @@ Indeks semua nota harian dan ringkasan mingguan dalam folder Daily. Setiap nota 
 - [[2026-11-24]]
 - [[2026-11-25]]
 - [[2026-11-29]]
+- [[2026-11-30]]
 
 ## Sumber asal
 - Templat: `Templates/Nota Harian.md`
