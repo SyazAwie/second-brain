@@ -1,6 +1,7 @@
 ---
 jenis: sumber
 topik: PowerShell, C#, Win32 API, Windows
+up: "[[PowerShell dan Windows]]"
 dicipta: 2026-11-29
 ---
 # Kawal tetapan Windows dari PowerShell melalui Add-Type C#

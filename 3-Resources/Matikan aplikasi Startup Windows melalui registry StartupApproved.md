@@ -1,6 +1,7 @@
 ---
 jenis: sumber
 topik: Windows, Startup, registry, prestasi
+up: "[[PowerShell dan Windows]]"
 dicipta: 2026-11-29
 ---
 # Matikan aplikasi Startup Windows melalui registry StartupApproved

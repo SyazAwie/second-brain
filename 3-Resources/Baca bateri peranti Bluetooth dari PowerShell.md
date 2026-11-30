@@ -1,6 +1,7 @@
 ---
 jenis: sumber
 topik: Bluetooth, PowerShell, Windows, perkakasan
+up: "[[PowerShell dan Windows]]"
 dicipta: 2026-11-29
 ---
 # Baca bateri peranti Bluetooth dari PowerShell

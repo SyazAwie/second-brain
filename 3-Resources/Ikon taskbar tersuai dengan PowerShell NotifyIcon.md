@@ -1,6 +1,7 @@
 ---
 jenis: sumber
 topik: PowerShell, WinForms, Windows, taskbar
+up: "[[PowerShell dan Windows]]"
 dicipta: 2026-11-29
 ---
 # Ikon taskbar tersuai dengan PowerShell NotifyIcon

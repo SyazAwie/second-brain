@@ -52,7 +52,16 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[Ubah PATH Windows dengan selamat melalui registry]]: System PATH menang atas User PATH; jangan guna `setx`.
   - [[Python MSYS2 tiada pip - guna py launcher]]: `python`/`python3`/`pip` kini Python 3.10.
   - [[Java 8 kekal default walaupun JDK 23 dipasang]]: JAVA_HOME bertanda petik; uninstall Java 8 dengan msiexec.
-  - [[Spesifikasi laptop Lenovo LOQ 15IAX9]]
+  - [[Spesifikasi laptop Lenovo LOQ 15IAX9]]: termasuk slot SSD kedua (M.2 2280) untuk upgrade storan.
+- **Automasi dan tetapan Windows (2026-11-29)**
+  - [[Kawal tetapan Windows dari PowerShell melalui Add-Type C#]]
+  - [[Matikan aplikasi Startup Windows melalui registry StartupApproved]]
+  - [[Menu klik kanan tersuai Windows tanpa admin]]
+  - [[Tetapan prestasi penuh laptop gaming Windows (GPU, HAGS, mod kuasa)]]
+  - [[Baca bateri peranti Bluetooth dari PowerShell]]
+  - [[Ikon taskbar tersuai dengan PowerShell NotifyIcon]]
+  - [[Aplikasi tray PowerShell hilang selepas dilancarkan dari terminal]]
+  - [[Tesseract gagal dalam skrip PowerShell 5.1 kerana stderr dianggap ralat]]
 - Lihat juga: [[Laravel]], [[Pangkalan Data MySQL dan MariaDB]]
 
 ## Sumber asal

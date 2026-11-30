@@ -1,6 +1,7 @@
 ---
 jenis: sumber
 topik: Windows, registry, Explorer, FFmpeg, Tesseract
+up: "[[PowerShell dan Windows]]"
 dicipta: 2026-11-29
 ---
 # Menu klik kanan tersuai Windows tanpa admin
