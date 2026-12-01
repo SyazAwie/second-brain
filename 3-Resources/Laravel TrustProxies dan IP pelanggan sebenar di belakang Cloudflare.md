@@ -16,6 +16,9 @@ Laravel hanya mempercayai header proksi (`X-Forwarded-For`, `X-Forwarded-Proto`,
 - Header yang dipercayai secara lalai (Laravel 11+): XFF, Host, Port, Proto, Prefix, AWS_ELB. Jika `X-Forwarded-Host` dipercayai, URL yang dijana daripada permintaan (contoh pautan set semula kata laluan) mengikut Host itu. Tetapkan `APP_URL` dan pertimbangkan untuk tidak mempercayai Host.
 - Tetapan SSL Cloudflare (Flexible / Full / Full strict) menentukan sama ada pelayan menerima HTTP atau HTTPS. Mod Flexible + `X-Forwarded-Proto` yang tidak dipercayai boleh menyebabkan gelung lencongan HTTPS.
 - Sahkan mod sebenar dahulu (tanya pentadbir pelayan: terowong atau proksi? mod SSL?) sebelum mengubah kod. Pembetulan di peringkat pelayan web tidak memerlukan versi aplikasi baharu.
+- **Semak dari luar (2026-12-01):** laman yang dilindungi cabaran bot Cloudflare memberi `403` + `Cf-Mitigated: challenge` kepada curl, jadi header aplikasi perlu dibaca dari pelayar sebenar (cth. `fetch(location.href)` dalam konsol). `openssl s_client` tetap boleh menyemak sijil (sijil tepi Cloudflare, bukan sijil origin).
+- **Cara sahkan IP yang dilihat aplikasi:** log masuk sebagai pentadbir dan lihat lajur IP dalam sejarah log masuk / log audit. IP dalam julat Cloudflare (`104.16–31.`, `172.64–71.`, `162.158.`, `108.162.` …) atau `127.0.0.1` bermakna IP sebenar hilang; IP rumah/telefon sebenar bermakna pelayan sudah dikonfigurasi.
+- Jika aplikasi hanya mempercayai header terowong apabila mod demo dihidupkan, pelayan produksi di belakang Cloudflare tidak akan mendapat IP sebenar melainkan pelayan web memulihkannya (`mod_remoteip`).
 
 ## Sumber asal
 - Dokumentasi Laravel: Requests, bahagian "Configuring Trusted Proxies"
@@ -26,4 +29,4 @@ Laravel hanya mempercayai header proksi (`X-Forwarded-For`, `X-Forwarded-Proto`,
 - Hab: [[Laravel]]; lihat juga [[Keselamatan Web]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
 - Lihat juga: [[Laravel di belakang cloudflared - URL permintaan guna Host yang ditulis semula]], [[Cloudflare Quick Tunnel untuk demo aplikasi dari komputer riba]]
-- Nota harian: [[2026-11-19]]
+- Nota harian: [[2026-11-19]], [[2026-12-01]]
