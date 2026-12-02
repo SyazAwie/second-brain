@@ -62,6 +62,8 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[Ikon taskbar tersuai dengan PowerShell NotifyIcon]]
   - [[Aplikasi tray PowerShell hilang selepas dilancarkan dari terminal]]
   - [[Tesseract gagal dalam skrip PowerShell 5.1 kerana stderr dianggap ralat]]
+- **Pendrive (2026-12-02)**
+  - [[Android TV cipta folder telefon pada pendrive]]: folder kosong gaya telefon; semak dahulu, kemudian padam dengan `-LiteralPath`.
 - Lihat juga: [[Laravel]], [[Pangkalan Data MySQL dan MariaDB]]
 
 ## Sumber asal

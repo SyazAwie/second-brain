@@ -39,4 +39,4 @@ exit
 ## Pautan berkaitan
 - Indeks: [[PowerShell dan Windows]]
 - Nota harian: [[2026-11-29]]
-- Berkait: [[Sandaran tahan ransomware (simpanan bertingkat dan luar talian)]] (pendrive sebagai simpanan luar talian), [[Audit dan pembersihan ruang cakera Windows]] (`Remove-Item` dan TRIM: data sukar dipulihkan)
+- Berkait: [[Sandaran tahan ransomware (simpanan bertingkat dan luar talian)]] (pendrive sebagai simpanan luar talian), [[Audit dan pembersihan ruang cakera Windows]] (`Remove-Item` dan TRIM: data sukar dipulihkan), [[Android TV cipta folder telefon pada pendrive]] (folder yang muncul selepas pendrive ini dicucuk ke TV)
