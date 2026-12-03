@@ -27,6 +27,11 @@ jika teks yang sama muncul, ia bukan nilai medan itu:
 - kod "nama_pemohon": "ERASED BN" adalah SALAH (medan ini biasanya kosong; guna null jika tiada nilai jelas)
 ~~~
 
+## Pemerhatian kemudian (2026-12-03)
+- Pembetulan staf **tidak melatih** model. Ia hanya menambah senarai nilai salah dalam prompt bagi **kategori yang sama**, iaitu satu pembetulan terkini bagi setiap medan, maksimum 8 medan.
+- Ia berkesan untuk teks salah yang berulang (contoh: label bercetak diambil sebagai nilai). Ia tidak membantu kesilapan "hampir tepat" yang unik bagi setiap dokumen (contoh: digit tarikh tulisan tangan 3→7, username salah satu huruf), kerana punca kesilapan itu ialah OCR.
+- Untuk menilai kesannya, perlu beberapa dokumen dalam kategori yang sama. Bandingkan ketepatan dokumen awal dengan dokumen kemudian, atau jalankan `ocr:nilai` dengan dan tanpa `--tanpa-few-shot`.
+
 ## Pautan berkaitan
 - Nota harian: [[2026-10-28]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]
