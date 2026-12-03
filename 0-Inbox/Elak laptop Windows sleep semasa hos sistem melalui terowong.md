@@ -27,6 +27,7 @@ Sistem yang dibuka melalui Cloudflare Quick Tunnel berjalan sepenuhnya pada lapt
   Get-WinEvent -FilterHashtable @{LogName='System'; StartTime=(Get-Date).Date; Id=42,1,506,507,12}
   ```
 - **Bateri bila sentiasa dicas:** bateri tidak boleh "overcharge" dan lithium-ion tiada memory effect (mitos dari zaman NiCd/NiMH). Yang memendekkan hayat bateri ialah kekal 100% lama dan panas. Lenovo Vantage → Battery Conservation Mode menghadkan cas sekitar 80%.
+- **Penutup (lid) dan clamshell mode:** "tutup penutup" = lipat skrin sehingga rapat. Dengan LIDACTION AC = 0, laptop yang dicas terus berjalan bila ditutup. Jika monitor luar bersambung, ia menjadi satu-satunya skrin (perlu papan kekunci dan tetikus luar). Bila guna bateri, laptop tetap sleep bila ditutup walaupun monitor luar bersambung. Jangan masukkan laptop yang masih bercas ke dalam beg, dan biarkan lubang angin terbuka (letak atas stand).
 
 ## Sumber asal
 - Sesi Claude Code 2026-12-03 semasa sistem [[DMS PKINK - Sistem Arkib Digital]] dibuka melalui terowong.

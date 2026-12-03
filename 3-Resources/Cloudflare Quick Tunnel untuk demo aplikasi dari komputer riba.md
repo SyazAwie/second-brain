@@ -18,6 +18,7 @@ up: "[[Laravel]]"
 - Fail alamat boleh tertinggal bila proses dihentikan dengan Ctrl+C. Tulis **degupan** (cap masa) setiap 10 s dan anggap terowong mati jika degupan > 30 s, supaya aplikasi tidak menghala ke alamat yang sudah mati.
 - Pautan dalam emel yang dijana semasa pentadbir menggunakan alamat tempatan akan pecah di telefon peserta: paksa semua URL ikut alamat terowong semasa sesi.
 - Keselamatan: sesiapa yang ada pautan boleh mengakses laman. Pastikan data yang dibuka bukan data sebenar, atau tambah lapisan kod akses / Cloudflare Access.
+- **Alamat tetap (dinilai 2026-12-03, belum diguna):** Quick Tunnel tidak boleh diberi alamat tetap. Ada tiga pilihan. (1) Cloudflare Named Tunnel + domain sendiri: terowong percuma, domain sekitar RM45–60 setahun untuk .com, dan header `CF-Connecting-IP` kekal. (2) ngrok: satu domain statik percuma, tetapi pelawat nampak halaman amaran dan kuota terhad. (3) Tailscale Funnel: percuma, alamat `*.ts.net`. Pilihan 2 dan 3 bukan Cloudflare, jadi kod yang hanya mempercayai `CF-Connecting-IP` akan melihat semua pelawat sebagai 127.0.0.1. Subdomain domain organisasi memerlukan kelulusan IT organisasi.
 
 ## Sumber asal
 - Kerja projek [[DMS PKINK - Sistem Arkib Digital]] Fasa D (demo di telefon), 2026-10-28.
