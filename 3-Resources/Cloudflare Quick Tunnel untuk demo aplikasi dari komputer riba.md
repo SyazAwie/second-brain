@@ -19,6 +19,8 @@ up: "[[Laravel]]"
 - Pautan dalam emel yang dijana semasa pentadbir menggunakan alamat tempatan akan pecah di telefon peserta: paksa semua URL ikut alamat terowong semasa sesi.
 - Keselamatan: sesiapa yang ada pautan boleh mengakses laman. Pastikan data yang dibuka bukan data sebenar, atau tambah lapisan kod akses / Cloudflare Access.
 - **Alamat tetap (dinilai 2026-12-03, belum diguna):** Quick Tunnel tidak boleh diberi alamat tetap. Ada tiga pilihan. (1) Cloudflare Named Tunnel + domain sendiri: terowong percuma, domain sekitar RM45–60 setahun untuk .com, dan header `CF-Connecting-IP` kekal. (2) ngrok: satu domain statik percuma, tetapi pelawat nampak halaman amaran dan kuota terhad. (3) Tailscale Funnel: percuma, alamat `*.ts.net`. Pilihan 2 dan 3 bukan Cloudflare, jadi kod yang hanya mempercayai `CF-Connecting-IP` akan melihat semua pelawat sebagai 127.0.0.1. Subdomain domain organisasi memerlukan kelulusan IT organisasi.
+- **Ubah kod semasa terowong hidup (2026-12-06):** arahan PHP/artisan yang sedang berjalan sudah memuatkan kodnya ke memori, jadi sunting kod tidak menjejaskan terowong itu (alamat dan had masa lama kekal). Tetapan baharu hanya terpakai bila arahan dimulakan semula, dan memulakan semula Quick Tunnel sentiasa memberi alamat baharu yang perlu dikongsi semula.
+- **Had masa untuk akses awam data sebenar:** dalam DMS PKINK, `demo:terowong --sebenar` lalai 2 jam (maksimum 8) dan `--jam=0` = tanpa had masa (dipilih sendiri, mula/tamat direkod dalam log audit). Lalai yang berhad dikekalkan supaya data sebenar tidak terdedah tanpa had secara tidak sengaja.
 
 ## Sumber asal
 - Kerja projek [[DMS PKINK - Sistem Arkib Digital]] Fasa D (demo di telefon), 2026-10-28.
@@ -26,5 +28,5 @@ up: "[[Laravel]]"
 - Berkait: [[Mod demo Laravel dengan fail penanda dan pangkalan data salinan]], [[Herd nginx 504 selepas 60 saat untuk permintaan PHP yang lama]].
 
 ## Pautan berkaitan
-- Nota harian: [[2026-10-28]]
+- Nota harian: [[2026-10-28]], [[2026-12-06]]
 - Berkait: [[Kamera pelayar dengan getUserMedia]], [[Pindah laman Netlify dengan fungsi berjadual ke cPanel]]
