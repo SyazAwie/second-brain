@@ -89,6 +89,7 @@ Apa yang dikira "siap"?
   - 645 ujian.
   - Lihat [[Composer config.platform untuk dua versi PHP pelayan]], [[Laravel 13.45 TextMessage memecahkan logo emel terbenam]], [[Mod gelap Bootstrap 5.3 tanpa kelipan dan semakan kontras WCAG]], [[Kemas kini masa nyata Laravel - polling, SSE atau Reverb]], [[Laporan Excel selamat dengan PhpSpreadsheet]].
 - 2026-12-06 (petang): Phase 7 dihentikan; update penuh menunggu ulasan SV. Semasa ujian staf, perlindungan log masuk ditukar kepada **berlapis** (had ikut No. KP, kuki peranti dipercayai, sekatan IP automatik hanya pada borang awam, had pendaftaran 60/jam + 300 menunggu), kerana seluruh pejabat berkongsi satu IP. Cawangan `ip-dikongsi`, 664 ujian, belum di-push. Lihat [[Smart lockout - had log masuk ikut akaun dan kuki peranti]], [[Sekatan IP mengunci seluruh pejabat di sebalik NAT]].
+- 2026-12-06 (malam): helaian ujian SV "RALAT SISTEM DDMS" (5 isu) siap dalam `ralat-061226` (dari `ip-dikongsi`), **PR #51 dibuka, belum digabung**. Keputusan: semakan pendua tanpa Tong Sampah dan hanya pada Utama > Dokumen > Muat Naik; seksyen pejabat tanpa peringkat turut disembunyikan daripada pemohon. Skrip SQL baharu `database/sql/v120_02_indeks_hash_imbasan.sql` mesti dijalankan sebelum kod dipasang dan dimasukkan dalam naik taraf Phase 7. 701 ujian. Lihat [[Butang utama tidak kelihatan kerana warna CSS hanya ditakrif per halaman]], [[Amaran fail pendua dengan hash SHA-256 dan token pelayan]].
 
 ## Pautan berkaitan
 - Area: [[Latihan Industri PKINK]]

@@ -28,6 +28,13 @@ $this->from(route('dokumen.create'))->post(route('dokumen.store'), $data)
 $this->get(route('dokumen.create'))->assertSee('Baris 2, Kuantiti: nilai tidak sah.');
 ~~~
 
+## Tambahan 2026-12-06
+Berlaku juga tanpa `assertSessionHasErrors`: POST gagal validasi diikuti GET berasingan, `$errors` kosong dalam paparan. Penyelesaian paling mudah ialah mengikut redirect terus pada POST itu, seperti pelayar:
+~~~text
+$html = $this->followingRedirects()->post(route('...'), $dataSalah)->assertOk()->getContent();
+$this->assertStringContainsString('Nama peringkat wajib diisi.', $html);
+~~~
+
 ## Pautan berkaitan
 - Nota harian: [[2026-10-25]]
 - Projek: [[DMS PKINK - Sistem Arkib Digital]]

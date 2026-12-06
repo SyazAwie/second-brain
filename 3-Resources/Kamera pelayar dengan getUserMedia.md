@@ -13,6 +13,7 @@ up: "[[CSS dan UI Web]]"
 - Kamera belakang: `{ video: { facingMode: { ideal: 'environment' } } }`.
 - Semak `window.isSecureContext` dan `navigator.mediaDevices?.getUserMedia` dahulu; jika tiada, sorok butang kamera atau beri mesej.
 - Masukkan fail ke medan input dengan `DataTransfer` (`dt.items.add(fail); input.files = dt.files`), boleh untuk medan satu fail atau berbilang fail.
+- Teknik yang sama berguna untuk ujian pelayar automatik (2026-12-06): `upload_file` Chrome DevTools MCP gagal pada input fail tersembunyi di sebalik butang "Pilih Fail". Ambil bait fail dengan `fetch(...).blob()`, bina `new File([...])`, masukkan melalui `DataTransfer`, dan **sahkan `input.files.length` sebelum menekan Simpan** (jika tidak, borang dihantar tanpa fail dan rekod sebenar tercipta).
 - Tangani izin kamera **ditolak** dengan mesej yang jelas.
 - Header `Permissions-Policy: camera=(self)` membenarkan kamera untuk laman sendiri sahaja.
 - Telefon perlukan HTTPS, jadi untuk demo telefon perlu terowong HTTPS.
