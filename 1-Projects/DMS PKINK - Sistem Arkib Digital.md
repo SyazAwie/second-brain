@@ -88,6 +88,7 @@ Apa yang dikira "siap"?
   - Keputusan: FULLTEXT ditangguh selepas 10 Dis (LIKE ~0.5 s pada 10k dokumen, 1.2–5.5 s pada 50k).
   - 645 ujian.
   - Lihat [[Composer config.platform untuk dua versi PHP pelayan]], [[Laravel 13.45 TextMessage memecahkan logo emel terbenam]], [[Mod gelap Bootstrap 5.3 tanpa kelipan dan semakan kontras WCAG]], [[Kemas kini masa nyata Laravel - polling, SSE atau Reverb]], [[Laporan Excel selamat dengan PhpSpreadsheet]].
+- 2026-12-06 (petang): Phase 7 dihentikan; update penuh menunggu ulasan SV. Semasa ujian staf, perlindungan log masuk ditukar kepada **berlapis** (had ikut No. KP, kuki peranti dipercayai, sekatan IP automatik hanya pada borang awam, had pendaftaran 60/jam + 300 menunggu), kerana seluruh pejabat berkongsi satu IP. Cawangan `ip-dikongsi`, 664 ujian, belum di-push. Lihat [[Smart lockout - had log masuk ikut akaun dan kuki peranti]], [[Sekatan IP mengunci seluruh pejabat di sebalik NAT]].
 
 ## Pautan berkaitan
 - Area: [[Latihan Industri PKINK]]

@@ -15,6 +15,7 @@ Dalam Windows PowerShell 5.1, `-Encoding utf8` bermaksud **UTF-8 dengan BOM**. P
 ## Penyelesaian
 1. Semak tiga bait pertama fail. Jika `EF BB BF`, buang.
 2. Untuk menulis fail kod dari PowerShell 5.1, guna .NET dengan `UTF8Encoding($false)`.
+3. Berulang 2026-12-06 (ujian "matikan pembetulan seketika" dengan `Get-Content -Raw` + `-replace` + `Set-Content -Encoding utf8`): BOM DAN mojibake (`·` jadi `Â·`) sekali gus. Untuk perubahan sementara pada fail kod, guna alat sunting teks atau `git stash`/`git checkout -- fail`, bukan kitaran Get-Content/Set-Content.
 
 ## Arahan yang berjaya
 ~~~text
