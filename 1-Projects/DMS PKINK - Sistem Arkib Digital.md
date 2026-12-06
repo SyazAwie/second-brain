@@ -78,6 +78,16 @@ Apa yang dikira "siap"?
 - 2026-11-24: perancangan siri 10 video tutorial staf dan video perintis 04 "Imbas dan Hantar" (menunggu semakan penyelia). Lihat [[Video Tutorial dan Rakaman Pelayar]].
 - 2026-11-25: punca mesej "Fail tidak dapat diimbas untuk virus" di pelayan Linux (clamdscan tanpa `--fdpass`), dan PDF "Panduan Pembetulan Server" (18 halaman) untuk pentadbir pelayan, dalam cawangan `panduan-server-ddms2` (belum push). Lihat [[ClamAV clamdscan Access denied untuk fail upload PHP (--fdpass)]], [[Ujian antivirus dengan fail EICAR]], [[Semak SSL certificate setiap vhost Apache dengan openssl s_client]].
 - 2026-12-01: semakan pautan baharu `ddms.pkink.gov.my` (di belakang Cloudflare): SSL dan header `Server` selesai; risiko IP sebenar hilang dicatat (PROGRESS #44). Keluaran seterusnya dinamakan **v1.2.0** (selepas maklum balas ujian staf; v1.1.1 untuk hotfix kecemasan). Versi sistem kini dipaparkan di halaman log masuk dan sidebar (`main` `6463dce`). Lihat [[Penomboran versi semantik MAJOR.MINOR.PATCH]], [[Laravel TrustProxies dan IP pelanggan sebenar di belakang Cloudflare]].
+- 2026-12-06: **v1.2.0 Phase 0–5 siap** mengikut prompt penyelia (`Prompt_Claude_Code_DMS_v1.2.0.md`).
+  - Phase 1 dua pelayan, PHP 8.3 Linux dan 8.4 Windows (PR #45).
+  - Phase 2 kad kategori ikut bahagian pemilik, dengan SQL `jenis_dokumen.bahagian_id` (PR #46).
+  - Phase 3 mod cerah/gelap dengan AA dalam kedua-dua mod (PR #47).
+  - Senarai 10 setiap halaman dengan lajur Bil., dan warna status Selesai (PR #48).
+  - Phase 4 kemas kini langsung, polling 20 s bersama Web Push (PR #49).
+  - Phase 5 halaman Carian: carian langsung, penapis, laporan CSV/Excel/PDF, ZIP bertera air, dan dropdown boleh-taip.
+  - Keputusan: FULLTEXT ditangguh selepas 10 Dis (LIKE ~0.5 s pada 10k dokumen, 1.2–5.5 s pada 50k).
+  - 645 ujian.
+  - Lihat [[Composer config.platform untuk dua versi PHP pelayan]], [[Laravel 13.45 TextMessage memecahkan logo emel terbenam]], [[Mod gelap Bootstrap 5.3 tanpa kelipan dan semakan kontras WCAG]], [[Kemas kini masa nyata Laravel - polling, SSE atau Reverb]], [[Laporan Excel selamat dengan PhpSpreadsheet]].
 
 ## Pautan berkaitan
 - Area: [[Latihan Industri PKINK]]

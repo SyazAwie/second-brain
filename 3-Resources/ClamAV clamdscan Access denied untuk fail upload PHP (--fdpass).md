@@ -41,6 +41,8 @@ sudo -u www-data /usr/local/bin/clamdscan-dms --no-summary /tmp/bersih.txt  # OK
 
 Diuji dalam Docker `ubuntu:24.04` (apt clamav clamav-daemon; tiada systemd, jadi `mkdir /run/clamav && chown clamav:clamav /run/clamav` lalu `clamd`).
 
+**Kemas kini 2026-12-06 (DMS v1.2.0):** kod kini menambah `--fdpass` secara automatik bila binari ialah `clamdscan` biasa pada OS bukan Windows (`PemeriksaFail::arahanClamav`), jadi wrapper tidak lagi wajib. `clamscan` (membaca fail sendiri), wrapper bernama lain dan Windows tidak berubah. Disahkan dengan imej `clamav/clamav:stable` (ClamAV 1.5.5), fail milik `nobody` mod 0600: tanpa `--fdpass` keluar `File path check failure: Permission denied` (kod 2); dengan `--fdpass` fail bersih `OK` (kod 0), EICAR `FOUND` (kod 1). Nota harian: [[2026-12-06]].
+
 Berkait: [[Pemeriksaan fail muat naik (antivirus, bom fail, CSP sandbox)]], [[Windows Defender MpCmdRun gagal dari PHP sehingga semua fail dianggap virus]]
 
 ## Berkaitan

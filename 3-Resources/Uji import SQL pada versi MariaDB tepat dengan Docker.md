@@ -17,6 +17,8 @@ Pelayan pangkalan data pembangunan (contohnya XAMPP) jarang sama versinya dengan
 - Ujian aplikasi (PHPUnit Laravel) boleh dihalakan ke bekas dengan menukar `database.connections.mysql` dalam `setUp()`. Import semula dump sebelum setiap larian kerana tiada transaksi yang di-rollback.
 - Banding skema dua DB dengan `SHOW CREATE TABLE` (buang `AUTO_INCREMENT=` dan isih baris; MariaDB 12 memaparkan kunci asing mengikut urutan ia dicipta).
 - Memori komputer terhad: hentikan bekas yang sudah selesai diuji.
+- **2026-12-06:** klien `mysql` dalam imej `mysql:8.4` menggunakan latin1 secara lalai. Dump yang memulihkan `CHARACTER_SET_CLIENT` lama sebelum blok semakan diri gagal dengan `ERROR 1267 Illegal mix of collations`. Import dengan `--default-character-set=utf8mb4`, atau tambah `SET NAMES utf8mb4` sebelum blok semakan dalam penjana dump.
+- **2026-12-06:** skrip matriks `skrip/dev/uji_docker.ps1` (DMS): PHP 8.3 + MariaDB 10.11.14 (lctn 0) dan PHP 8.4 + MariaDB 12.3.2 (lctn 1); import dump, jalankan skrip SQL baharu, suite penuh dengan deprecation dilog, kemudian ujian asap HTTP terhadap skema sebenar. Pemboleh ubah `DB_*` hanya diberi kepada ujian asap supaya suite biasa kekal pada SQLite. Lihat [[Ujian Laravel gagal dengan .env produksi]], [[MariaDB 12 tiada mysqldump, guna mariadb-dump]].
 
 ## Sumber asal
 - Hotfix pakej DMS PKINK v1.1.0, [[2026-11-23]]
