@@ -2,6 +2,7 @@
 jenis: sumber
 topik: pengurusan keluaran, versi
 dicipta: 2026-12-01
+up: "[[Laravel]]"
 ---
 # Penomboran versi semantik MAJOR.MINOR.PATCH
 

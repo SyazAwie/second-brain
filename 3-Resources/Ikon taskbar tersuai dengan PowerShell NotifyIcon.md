@@ -22,4 +22,4 @@ Skrip PowerShell 5.1 boleh memaparkan ikon di system tray (sebelah jam) melalui 
 
 ## Sumber asal
 - Kod: `C:\Users\syazw\Scripts\PembantuLaptop\pembantu-laptop.ps1`, `Pembantu.cs`, `C:\Users\syazw\Scripts\BTBateri\bt-bateri.ps1`
-- Berkait: [[Aplikasi tray PowerShell hilang selepas dilancarkan dari terminal]], [[Kawal tetapan Windows dari PowerShell melalui Add-Type C#]], [[Baca bateri peranti Bluetooth dari PowerShell]]
+- Berkait: [[Aplikasi tray PowerShell hilang selepas dilancarkan dari terminal]], [[Kawal tetapan Windows dari PowerShell melalui Add-Type CSharp]], [[Baca bateri peranti Bluetooth dari PowerShell]]

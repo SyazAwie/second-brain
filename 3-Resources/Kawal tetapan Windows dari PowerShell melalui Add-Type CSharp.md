@@ -4,7 +4,7 @@ topik: PowerShell, C#, Win32 API, Windows
 up: "[[PowerShell dan Windows]]"
 dicipta: 2026-11-29
 ---
-# Kawal tetapan Windows dari PowerShell melalui Add-Type C#
+# Kawal tetapan Windows dari PowerShell melalui Add-Type CSharp
 
 ## Ringkasan dalam 3 ayat
 Banyak tetapan Windows tiada cmdlet PowerShell, tetapi boleh dikawal melalui API Win32/COM yang dipanggil dari kelas C# yang dikompil dengan `Add-Type -TypeDefinition`. PowerShell 5.1 mengkompil C# 5, jadi elakkan `$"..."`, `?.` dan `nameof`. Semua fungsi di bawah tidak perlu admin.

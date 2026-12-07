@@ -36,6 +36,7 @@
 - [[Sains Data dan Ramalan Siri Masa]]
 - [[Pangkalan Data MySQL dan MariaDB]]
 - [[Video Tutorial dan Rakaman Pelayar]]
+- [[Claude Code dan Second Brain]]
 
 ## Nota harian
 - [[Indeks Nota Harian]]

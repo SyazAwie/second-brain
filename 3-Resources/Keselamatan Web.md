@@ -33,6 +33,13 @@ Amalan keselamatan yang dilaksanakan dalam projek [[DMS PKINK - Sistem Arkib Dig
   - [[ClamAV clamdscan Access denied untuk fail upload PHP (--fdpass)]]: clamd tidak boleh baca fail sementara upload PHP.
   - [[Ujian antivirus dengan fail EICAR]]: buktikan pengimbas benar-benar mengesan, bukan sekadar "tiada ralat".
   - [[Semak SSL certificate setiap vhost Apache dengan openssl s_client]]: certificate sebenar bagi setiap domain (SNI).
+- **Log masuk di sebalik NAT dan eksport (2026-12-06)**
+  - [[Sekatan IP mengunci seluruh pejabat di sebalik NAT]]
+  - [[Smart lockout - had log masuk ikut akaun dan kuki peranti]]
+  - [[Laporan Excel selamat dengan PhpSpreadsheet]]
+  - [[Amaran fail pendua dengan hash SHA-256 dan token pelayan]] (hab: [[Laravel]])
+- **Alat AI**
+  - [[codebase-memory-mcp - penilaian sebelum pasang]] (hab: [[Claude Code dan Second Brain]])
 - Lihat juga: [[Laravel]]
 
 ## Sumber asal

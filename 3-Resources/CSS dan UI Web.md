@@ -25,6 +25,12 @@ Teknik CSS dan antara muka web yang digunakan dalam borang dan papan pemuka proj
   - [[Graphviz dalam pelayar dengan viz.js untuk ERD]]
 - **Hosting laman web (2026-11-01)**
   - [[Pindah laman Netlify dengan fungsi berjadual ke cPanel]]: Netlify Functions berjadual diganti Cron Job cPanel.
+- **Laman web luar (2026-12-02)**
+  - [[Semak sama ada kesan glitch laman web disengajakan]]
+- **Tema dan komponen v1.2.0 (2026-12-06)**
+  - [[Mod gelap Bootstrap 5.3 tanpa kelipan dan semakan kontras WCAG]]
+  - [[Dropdown Tom Select terlindung di belakang panel backdrop-filter]]
+  - [[Butang utama tidak kelihatan kerana warna CSS hanya ditakrif per halaman]] (hab: [[Laravel]])
 - Lihat juga: [[Laravel]] (paginasi Bootstrap), [[Ujian Perisian]]
 
 ## Sumber asal

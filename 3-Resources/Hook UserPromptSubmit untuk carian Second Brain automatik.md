@@ -2,7 +2,7 @@
 jenis: sumber
 topik: Claude Code, hooks, Obsidian, Second Brain
 dicipta: 2026-11-30
-up: "[[PowerShell dan Windows]]"
+up: "[[Claude Code dan Second Brain]]"
 ---
 # Hook UserPromptSubmit untuk carian Second Brain automatik
 

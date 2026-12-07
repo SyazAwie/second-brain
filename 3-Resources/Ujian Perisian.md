@@ -39,6 +39,11 @@ Ujian automatik memastikan sesuatu pembaikan benar-benar berfungsi dan tidak ros
   - [[Import phpMyAdmin melalui curl gagal senyap di Git Bash]]: automasi import melalui phpMyAdmin sebenar.
   - [[Ujian antivirus dengan fail EICAR]]: uji fail dijangkiti, fail bersih dan pengimbas mati.
   - [[Rakam video tutorial pelayar dengan Playwright dan CDP screencast]]: raptai automatik menemui data rekaan yang salah.
+- **Matriks dua pelayan v1.2.0 (2026-12-06)**
+  - [[Ujian Laravel gagal dengan .env produksi]]: suite ujian tidak lagi bergantung pada `.env`.
+  - [[Laravel abaikan deprecation semasa ujian]]
+  - [[Ujian Laravel dalam mod production gagal 419 CSRF]]
+  - [[LIKE escape garis bawah berbeza antara SQLite dan MySQL]]: satu lagi beza SQLite dan MySQL.
 - Lihat juga: [[Laravel]], [[CSS dan UI Web]], [[Pangkalan Data MySQL dan MariaDB]], [[Video Tutorial dan Rakaman Pelayar]]
 
 ## Sumber asal

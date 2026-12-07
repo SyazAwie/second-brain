@@ -2,7 +2,7 @@
 jenis: penyelesaian
 topik: Lenovo, PSREF, WebFetch, PDF, Claude Code
 dicipta: 2026-11-30
-up: "[[PowerShell dan Windows]]"
+up: "[[Claude Code dan Second Brain]]"
 ---
 # PSREF Lenovo tidak boleh dibaca WebFetch - ekstrak PDF dengan pdftotext
 

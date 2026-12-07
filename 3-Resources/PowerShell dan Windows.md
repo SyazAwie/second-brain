@@ -54,7 +54,7 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[Java 8 kekal default walaupun JDK 23 dipasang]]: JAVA_HOME bertanda petik; uninstall Java 8 dengan msiexec.
   - [[Spesifikasi laptop Lenovo LOQ 15IAX9]]: termasuk slot SSD kedua (M.2 2280) untuk upgrade storan.
 - **Automasi dan tetapan Windows (2026-11-29)**
-  - [[Kawal tetapan Windows dari PowerShell melalui Add-Type C#]]
+  - [[Kawal tetapan Windows dari PowerShell melalui Add-Type CSharp]]
   - [[Matikan aplikasi Startup Windows melalui registry StartupApproved]]
   - [[Menu klik kanan tersuai Windows tanpa admin]]
   - [[Tetapan prestasi penuh laptop gaming Windows (GPU, HAGS, mod kuasa)]]
@@ -64,7 +64,10 @@ Windows PowerShell 5.1 ialah shell lalai di komputer kerja ini, dan banyak masal
   - [[Tesseract gagal dalam skrip PowerShell 5.1 kerana stderr dianggap ralat]]
 - **Pendrive (2026-12-02)**
   - [[Android TV cipta folder telefon pada pendrive]]: folder kosong gaya telefon; semak dahulu, kemudian padam dengan `-LiteralPath`.
-- Lihat juga: [[Laravel]], [[Pangkalan Data MySQL dan MariaDB]]
+- **Kuasa laptop dan Docker (2026-12-03 hingga 06)**
+  - [[Elak laptop Windows sleep semasa hos sistem melalui terowong]]
+  - [[PowerShell 5.1 merosakkan petikan dalam arahan docker exec]]
+- Lihat juga: [[Laravel]], [[Pangkalan Data MySQL dan MariaDB]], [[Claude Code dan Second Brain]] (hook, MCP, PSREF)
 
 ## Sumber asal
 - https://learn.microsoft.com/powershell

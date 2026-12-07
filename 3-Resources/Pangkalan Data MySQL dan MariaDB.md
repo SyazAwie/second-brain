@@ -22,6 +22,9 @@ Nota ini ialah indeks kepada masalah dan teknik pangkalan data MySQL dan MariaDB
 - **XAMPP di Windows**
   - [[XAMPP MariaDB tersangkut kerana multi-master.info rosak]]
   - [[XAMPP MariaDB gagal start kerana jadual sistem mysql.db rosak]]: jalankan `mysqld --console` untuk ralat sebenar.
+- **Sandaran dan carian (2026-12-06)**
+  - [[MariaDB 12 tiada mysqldump, guna mariadb-dump]]
+  - [[LIKE escape garis bawah berbeza antara SQLite dan MySQL]]
 - Lihat juga: [[Laravel]], [[Ujian Perisian]], [[PowerShell dan Windows]], [[Rajah dan ERD]]
 
 ## Sumber asal

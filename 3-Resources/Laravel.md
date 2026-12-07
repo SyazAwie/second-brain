@@ -71,6 +71,16 @@ Laravel ialah rangka kerja PHP yang digunakan untuk membina projek [[DMS PKINK -
   - [[Laravel TrustProxies dan IP pelanggan sebenar di belakang Cloudflare]]
   - [[MariaDB 10.5+ tolak CHECK pada lajur kunci asing CASCADE (ralat 1901)]] (hab: [[Pangkalan Data MySQL dan MariaDB]])
   - [[ClamAV clamdscan Access denied untuk fail upload PHP (--fdpass)]] (hab: [[Keselamatan Web]])
+- **v1.2.0: dua pelayan, UI dan ciri baharu (2026-12-01 hingga 06)**
+  - [[Penomboran versi semantik MAJOR.MINOR.PATCH]]
+  - [[Composer config.platform untuk dua versi PHP pelayan]]
+  - [[Laravel 13.45 TextMessage memecahkan logo emel terbenam]]
+  - [[Kemas kini masa nyata Laravel - polling, SSE atau Reverb]]
+  - [[Amaran fail pendua dengan hash SHA-256 dan token pelayan]]
+  - [[Butang utama tidak kelihatan kerana warna CSS hanya ditakrif per halaman]]
+  - Ujian: [[Laravel abaikan deprecation semasa ujian]], [[Ujian Laravel gagal dengan .env produksi]], [[Ujian Laravel dalam mod production gagal 419 CSRF]] (hab: [[Ujian Perisian]])
+  - Log masuk: [[Sekatan IP mengunci seluruh pejabat di sebalik NAT]], [[Smart lockout - had log masuk ikut akaun dan kuki peranti]] (hab: [[Keselamatan Web]])
+  - Pangkalan data: [[LIKE escape garis bawah berbeza antara SQLite dan MySQL]], [[MariaDB 12 tiada mysqldump, guna mariadb-dump]] (hab: [[Pangkalan Data MySQL dan MariaDB]])
 - Lihat juga: [[Ujian Perisian]], [[OCR dan AI Tempatan]], [[PowerShell dan Windows]], [[CSS dan UI Web]], [[Keselamatan Web]], [[Pangkalan Data MySQL dan MariaDB]]
 
 ## Sumber asal

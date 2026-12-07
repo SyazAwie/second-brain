@@ -2,6 +2,7 @@
 jenis: sumber
 topik: MCP, Claude Code, keselamatan, alat AI
 dicipta: 2026-11-30
+up: "[[Claude Code dan Second Brain]]"
 ---
 # codebase-memory-mcp - penilaian sebelum pasang
 
