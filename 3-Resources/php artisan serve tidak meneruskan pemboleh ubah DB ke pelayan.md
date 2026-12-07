@@ -22,9 +22,14 @@ Isu berkaitan: apabila tetapan di-cache (`php artisan optimize`), semua pemboleh
 ## Arahan yang berjaya
 ~~~powershell
 $env:DB_DATABASE='db_lain'
+$env:DEMO_DIBENARKAN='false'   # DMS PKINK: abaikan penanda terowong (lihat di bawah)
 Set-Location <folder projek>\public
 php -S 127.0.0.1:8010 ..\vendor\laravel\framework\src\Illuminate\Foundation\resources\server.php
 ~~~
+
+## Kemas kini 2026-12-07
+- `server.php` mesti dijalankan dari folder `public/`. Ia mencari `index.php` dalam folder semasa (`getcwd()`); jika dijalankan dari akar projek dengan `-t public`, setiap permintaan gagal dengan "Failed opening required ... index.php".
+- DMS PKINK: jika terowong Cloudflare sedang hidup pada komputer yang sama, salinan pada port lain terus mengubah hala ke URL terowong (yang menghidangkan DB sebenar). Tetapkan `DEMO_DIBENARKAN=false` bagi proses salinan supaya penanda terowong diabaikan, dan sekat `trycloudflare.com` dalam skrip pelayar automatik sebagai langkah keselamatan tambahan.
 
 ## Berkaitan
 - Hab: [[Laravel]]
